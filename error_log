@@ -1,0 +1,711 @@
+[09-Dec-2024 03:14:40 America/Boise] PHP Warning:  include(init.php): Failed to open stream: No such file or directory in /home1/thrsprot/public_html/admin/registration-list.php on line 3
+[09-Dec-2024 03:14:40 America/Boise] PHP Warning:  include(): Failed opening 'init.php' for inclusion (include_path='.:/opt/cpanel/ea-php82/root/usr/share/pear') in /home1/thrsprot/public_html/admin/registration-list.php on line 3
+[09-Dec-2024 03:14:40 America/Boise] PHP Warning:  Undefined variable $conn in /home1/thrsprot/public_html/admin/registration-list.php on line 106
+[09-Dec-2024 03:14:40 America/Boise] PHP Fatal error:  Uncaught TypeError: mysqli_query(): Argument #1 ($mysql) must be of type mysqli, null given in /home1/thrsprot/public_html/admin/registration-list.php:106
+Stack trace:
+#0 /home1/thrsprot/public_html/admin/registration-list.php(106): mysqli_query(NULL, 'SELECT * FROM `...')
+#1 {main}
+  thrown in /home1/thrsprot/public_html/admin/registration-list.php on line 106
+[11-Dec-2024 23:13:35 America/Boise] PHP Warning:  Undefined variable $response in /home1/thrsprot/public_html/admin/single_imei_upload.php on line 117
+[11-Dec-2024 23:15:04 America/Boise] PHP Warning:  Undefined variable $response in /home1/thrsprot/public_html/admin/single_imei_upload.php on line 117
+[11-Dec-2024 23:16:31 America/Boise] PHP Warning:  Undefined variable $response in /home1/thrsprot/public_html/admin/single_imei_upload.php on line 117
+[11-Dec-2024 23:19:10 America/Boise] PHP Warning:  Undefined variable $response in /home1/thrsprot/public_html/admin/single_imei_upload.php on line 117
+[11-Dec-2024 23:22:09 America/Boise] PHP Warning:  Undefined variable $response in /home1/thrsprot/public_html/admin/single_imei_upload.php on line 117
+[12-Dec-2024 23:34:03 America/Boise] PHP Warning:  include(init.php): Failed to open stream: No such file or directory in /home1/thrsprot/public_html/admin/bulk_imei_upload.php on line 3
+[12-Dec-2024 23:34:03 America/Boise] PHP Warning:  include(): Failed opening 'init.php' for inclusion (include_path='.:/opt/cpanel/ea-php82/root/usr/share/pear') in /home1/thrsprot/public_html/admin/bulk_imei_upload.php on line 3
+[12-Dec-2024 23:39:55 America/Boise] PHP Warning:  include(init.php): Failed to open stream: No such file or directory in /home1/thrsprot/public_html/admin/bulk_imei_upload.php on line 3
+[12-Dec-2024 23:39:55 America/Boise] PHP Warning:  include(): Failed opening 'init.php' for inclusion (include_path='.:/opt/cpanel/ea-php82/root/usr/share/pear') in /home1/thrsprot/public_html/admin/bulk_imei_upload.php on line 3
+[12-Dec-2024 23:40:00 America/Boise] PHP Warning:  include(init.php): Failed to open stream: No such file or directory in /home1/thrsprot/public_html/admin/bulk_imei_upload.php on line 3
+[12-Dec-2024 23:40:00 America/Boise] PHP Warning:  include(): Failed opening 'init.php' for inclusion (include_path='.:/opt/cpanel/ea-php82/root/usr/share/pear') in /home1/thrsprot/public_html/admin/bulk_imei_upload.php on line 3
+[12-Dec-2024 23:40:27 America/Boise] PHP Warning:  include(init.php): Failed to open stream: No such file or directory in /home1/thrsprot/public_html/admin/bulk_imei_upload.php on line 3
+[12-Dec-2024 23:40:27 America/Boise] PHP Warning:  include(): Failed opening 'init.php' for inclusion (include_path='.:/opt/cpanel/ea-php82/root/usr/share/pear') in /home1/thrsprot/public_html/admin/bulk_imei_upload.php on line 3
+[12-Dec-2024 23:40:27 America/Boise] PHP Warning:  Undefined variable $conn in /home1/thrsprot/public_html/admin/bulk_imei_upload.php on line 40
+[12-Dec-2024 23:40:27 America/Boise] PHP Fatal error:  Uncaught Error: Call to a member function real_escape_string() on null in /home1/thrsprot/public_html/admin/bulk_imei_upload.php:88
+Stack trace:
+#0 /home1/thrsprot/public_html/admin/bulk_imei_upload.php(40): validateSheetData(NULL, Array)
+#1 {main}
+  thrown in /home1/thrsprot/public_html/admin/bulk_imei_upload.php on line 88
+[12-Dec-2024 23:41:08 America/Boise] PHP Warning:  include(init.php): Failed to open stream: No such file or directory in /home1/thrsprot/public_html/admin/bulk_imei_upload.php on line 3
+[12-Dec-2024 23:41:08 America/Boise] PHP Warning:  include(): Failed opening 'init.php' for inclusion (include_path='.:/opt/cpanel/ea-php82/root/usr/share/pear') in /home1/thrsprot/public_html/admin/bulk_imei_upload.php on line 3
+[12-Dec-2024 23:41:08 America/Boise] PHP Warning:  include(init.php): Failed to open stream: No such file or directory in /home1/thrsprot/public_html/admin/bulk_imei_upload.php on line 3
+[12-Dec-2024 23:41:08 America/Boise] PHP Warning:  include(): Failed opening 'init.php' for inclusion (include_path='.:/opt/cpanel/ea-php82/root/usr/share/pear') in /home1/thrsprot/public_html/admin/bulk_imei_upload.php on line 3
+[12-Dec-2024 23:42:31 America/Boise] PHP Warning:  include(init.php): Failed to open stream: No such file or directory in /home1/thrsprot/public_html/admin/bulk_imei_upload.php on line 3
+[12-Dec-2024 23:42:31 America/Boise] PHP Warning:  include(): Failed opening 'init.php' for inclusion (include_path='.:/opt/cpanel/ea-php82/root/usr/share/pear') in /home1/thrsprot/public_html/admin/bulk_imei_upload.php on line 3
+[12-Dec-2024 23:42:32 America/Boise] PHP Warning:  Undefined variable $conn in /home1/thrsprot/public_html/admin/bulk_imei_upload.php on line 40
+[12-Dec-2024 23:42:32 America/Boise] PHP Fatal error:  Uncaught Error: Call to a member function real_escape_string() on null in /home1/thrsprot/public_html/admin/bulk_imei_upload.php:88
+Stack trace:
+#0 /home1/thrsprot/public_html/admin/bulk_imei_upload.php(40): validateSheetData(NULL, Array)
+#1 {main}
+  thrown in /home1/thrsprot/public_html/admin/bulk_imei_upload.php on line 88
+[12-Dec-2024 23:42:43 America/Boise] PHP Warning:  include(init.php): Failed to open stream: No such file or directory in /home1/thrsprot/public_html/admin/bulk_imei_upload.php on line 3
+[12-Dec-2024 23:42:43 America/Boise] PHP Warning:  include(): Failed opening 'init.php' for inclusion (include_path='.:/opt/cpanel/ea-php82/root/usr/share/pear') in /home1/thrsprot/public_html/admin/bulk_imei_upload.php on line 3
+[12-Dec-2024 23:42:46 America/Boise] PHP Warning:  include(init.php): Failed to open stream: No such file or directory in /home1/thrsprot/public_html/admin/bulk_imei_upload.php on line 3
+[12-Dec-2024 23:42:46 America/Boise] PHP Warning:  include(): Failed opening 'init.php' for inclusion (include_path='.:/opt/cpanel/ea-php82/root/usr/share/pear') in /home1/thrsprot/public_html/admin/bulk_imei_upload.php on line 3
+[12-Dec-2024 23:43:04 America/Boise] PHP Warning:  include(init.php): Failed to open stream: No such file or directory in /home1/thrsprot/public_html/admin/bulk_imei_upload.php on line 3
+[12-Dec-2024 23:43:04 America/Boise] PHP Warning:  include(): Failed opening 'init.php' for inclusion (include_path='.:/opt/cpanel/ea-php82/root/usr/share/pear') in /home1/thrsprot/public_html/admin/bulk_imei_upload.php on line 3
+[12-Dec-2024 23:43:05 America/Boise] PHP Warning:  Undefined variable $conn in /home1/thrsprot/public_html/admin/bulk_imei_upload.php on line 40
+[12-Dec-2024 23:43:05 America/Boise] PHP Fatal error:  Uncaught Error: Call to a member function real_escape_string() on null in /home1/thrsprot/public_html/admin/bulk_imei_upload.php:88
+Stack trace:
+#0 /home1/thrsprot/public_html/admin/bulk_imei_upload.php(40): validateSheetData(NULL, Array)
+#1 {main}
+  thrown in /home1/thrsprot/public_html/admin/bulk_imei_upload.php on line 88
+[13-Dec-2024 01:45:51 America/Boise] Clear table action received
+[13-Dec-2024 01:45:52 America/Boise] Table cleared successfully
+[13-Dec-2024 01:47:28 America/Boise] Clear table action received
+[13-Dec-2024 01:47:28 America/Boise] Table cleared successfully
+[13-Dec-2024 01:48:08 America/Boise] Clear table action received
+[13-Dec-2024 01:48:08 America/Boise] Table cleared successfully
+[13-Dec-2024 01:53:14 America/Boise] Clear table action received
+[13-Dec-2024 01:53:14 America/Boise] POST data: Array
+(
+    [action] => clear_table
+)
+
+[13-Dec-2024 01:53:14 America/Boise] Server request method: POST
+[13-Dec-2024 01:53:14 America/Boise] Attempting to send success response
+[13-Dec-2024 01:53:14 America/Boise] Success response sent: {"status":"success","message":"Table cleared successfully."}
+[13-Dec-2024 01:53:48 America/Boise] Clear table action received
+[13-Dec-2024 01:53:48 America/Boise] POST data: Array
+(
+    [action] => clear_table
+)
+
+[13-Dec-2024 01:53:48 America/Boise] Server request method: POST
+[13-Dec-2024 01:53:48 America/Boise] Attempting to send success response
+[13-Dec-2024 01:53:48 America/Boise] Success response sent: {"status":"success","message":"Table cleared successfully."}
+[13-Dec-2024 01:54:07 America/Boise] Clear table action received
+[13-Dec-2024 01:54:07 America/Boise] POST data: Array
+(
+    [action] => clear_table
+)
+
+[13-Dec-2024 01:54:07 America/Boise] Server request method: POST
+[13-Dec-2024 01:54:07 America/Boise] Attempting to send success response
+[13-Dec-2024 01:54:07 America/Boise] Success response sent: {"status":"success","message":"Table cleared successfully."}
+[13-Dec-2024 01:59:40 America/Boise] Clear table action received
+[13-Dec-2024 01:59:40 America/Boise] POST data: Array
+(
+    [action] => clear_table
+)
+
+[13-Dec-2024 01:59:40 America/Boise] Server request method: POST
+[13-Dec-2024 01:59:40 America/Boise] Attempting to send success response
+[13-Dec-2024 01:59:40 America/Boise] Success response sent: {"status":"success","message":"Table cleared successfully."}
+[13-Dec-2024 01:59:53 America/Boise] Clear table action received
+[13-Dec-2024 01:59:53 America/Boise] POST data: Array
+(
+    [action] => clear_table
+)
+
+[13-Dec-2024 01:59:53 America/Boise] Server request method: POST
+[13-Dec-2024 01:59:53 America/Boise] Attempting to send success response
+[13-Dec-2024 01:59:53 America/Boise] Success response sent: {"status":"success","message":"Table cleared successfully."}
+[13-Dec-2024 02:01:16 America/Boise] Clear table action received
+[13-Dec-2024 02:01:16 America/Boise] POST data: Array
+(
+    [action] => clear_table
+)
+
+[13-Dec-2024 02:01:16 America/Boise] Server request method: POST
+[13-Dec-2024 02:01:16 America/Boise] Attempting to send success response
+[13-Dec-2024 02:01:16 America/Boise] Success response sent: {"status":"success","message":"Table cleared successfully."}
+[16-Dec-2024 22:19:01 America/Boise] Clear table action received
+[16-Dec-2024 22:19:01 America/Boise] POST data: Array
+(
+    [action] => clear_table
+)
+
+[16-Dec-2024 22:19:01 America/Boise] Server request method: POST
+[16-Dec-2024 22:19:01 America/Boise] Attempting to send success response
+[16-Dec-2024 22:19:01 America/Boise] Success response sent: {"status":"success","message":"Table cleared successfully."}
+[17-Dec-2024 03:21:20 America/Boise] PHP Warning:  Undefined array key "user_name" in /home1/thrsprot/public_html/admin/index.php on line 10
+[17-Dec-2024 03:21:55 America/Boise] PHP Warning:  Undefined array key "user_name" in /home1/thrsprot/public_html/admin/index.php on line 10
+[17-Dec-2024 03:21:55 America/Boise] PHP Fatal error:  Uncaught TypeError: Unsupported operand types: string + null in /home1/thrsprot/public_html/admin/index.php:11
+Stack trace:
+#0 {main}
+  thrown in /home1/thrsprot/public_html/admin/index.php on line 11
+[17-Dec-2024 03:21:58 America/Boise] PHP Warning:  Undefined array key "user_name" in /home1/thrsprot/public_html/admin/index.php on line 10
+[17-Dec-2024 03:21:58 America/Boise] PHP Fatal error:  Uncaught TypeError: Unsupported operand types: string + null in /home1/thrsprot/public_html/admin/index.php:11
+Stack trace:
+#0 {main}
+  thrown in /home1/thrsprot/public_html/admin/index.php on line 11
+[17-Dec-2024 03:22:14 America/Boise] PHP Warning:  Undefined array key "user_name" in /home1/thrsprot/public_html/admin/index.php on line 10
+[17-Dec-2024 03:22:14 America/Boise] PHP Fatal error:  Uncaught TypeError: Unsupported operand types: string + null in /home1/thrsprot/public_html/admin/index.php:11
+Stack trace:
+#0 {main}
+  thrown in /home1/thrsprot/public_html/admin/index.php on line 11
+[17-Dec-2024 21:15:55 America/Boise] PHP Warning:  session_start(): Session cannot be started after headers have already been sent in /home1/thrsprot/public_html/admin/pages-logout.php on line 3
+[17-Dec-2024 21:15:55 America/Boise] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home1/thrsprot/public_html/admin/pages-logout.php:1) in /home1/thrsprot/public_html/admin/pages-logout.php on line 9
+[17-Dec-2024 21:15:58 America/Boise] PHP Warning:  session_start(): Session cannot be started after headers have already been sent in /home1/thrsprot/public_html/admin/pages-logout.php on line 3
+[17-Dec-2024 21:15:58 America/Boise] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home1/thrsprot/public_html/admin/pages-logout.php:1) in /home1/thrsprot/public_html/admin/pages-logout.php on line 9
+[17-Dec-2024 21:16:00 America/Boise] PHP Warning:  session_start(): Session cannot be started after headers have already been sent in /home1/thrsprot/public_html/admin/pages-logout.php on line 3
+[17-Dec-2024 21:16:00 America/Boise] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home1/thrsprot/public_html/admin/pages-logout.php:1) in /home1/thrsprot/public_html/admin/pages-logout.php on line 9
+[17-Dec-2024 23:16:07 America/Boise] PHP Warning:  session_start(): Session cannot be started after headers have already been sent in /home1/thrsprot/public_html/admin/pages-logout.php on line 3
+[17-Dec-2024 23:16:07 America/Boise] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home1/thrsprot/public_html/admin/pages-logout.php:1) in /home1/thrsprot/public_html/admin/pages-logout.php on line 9
+[17-Dec-2024 23:46:44 America/Boise] PHP Warning:  session_start(): Session cannot be started after headers have already been sent in /home1/thrsprot/public_html/admin/pages-logout.php on line 3
+[17-Dec-2024 23:46:44 America/Boise] PHP Warning:  session_destroy(): Trying to destroy uninitialized session in /home1/thrsprot/public_html/admin/pages-logout.php on line 8
+[17-Dec-2024 23:46:44 America/Boise] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home1/thrsprot/public_html/admin/pages-logout.php:1) in /home1/thrsprot/public_html/admin/pages-logout.php on line 9
+[17-Dec-2024 23:46:52 America/Boise] PHP Warning:  session_start(): Session cannot be started after headers have already been sent in /home1/thrsprot/public_html/admin/pages-logout.php on line 3
+[17-Dec-2024 23:46:52 America/Boise] PHP Warning:  session_destroy(): Trying to destroy uninitialized session in /home1/thrsprot/public_html/admin/pages-logout.php on line 8
+[17-Dec-2024 23:46:52 America/Boise] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home1/thrsprot/public_html/admin/pages-logout.php:1) in /home1/thrsprot/public_html/admin/pages-logout.php on line 9
+[17-Dec-2024 23:49:35 America/Boise] PHP Warning:  session_start(): Session cannot be started after headers have already been sent in /home1/thrsprot/public_html/admin/pages-logout.php on line 3
+[17-Dec-2024 23:49:35 America/Boise] PHP Warning:  session_destroy(): Trying to destroy uninitialized session in /home1/thrsprot/public_html/admin/pages-logout.php on line 8
+[17-Dec-2024 23:49:39 America/Boise] PHP Warning:  session_start(): Session cannot be started after headers have already been sent in /home1/thrsprot/public_html/admin/pages-logout.php on line 3
+[17-Dec-2024 23:49:39 America/Boise] PHP Warning:  session_destroy(): Trying to destroy uninitialized session in /home1/thrsprot/public_html/admin/pages-logout.php on line 8
+[17-Dec-2024 23:50:02 America/Boise] PHP Warning:  session_start(): Session cannot be started after headers have already been sent in /home1/thrsprot/public_html/admin/pages-logout.php on line 3
+[17-Dec-2024 23:50:02 America/Boise] PHP Warning:  session_destroy(): Trying to destroy uninitialized session in /home1/thrsprot/public_html/admin/pages-logout.php on line 8
+[17-Dec-2024 23:50:52 America/Boise] PHP Warning:  session_start(): Session cannot be started after headers have already been sent in /home1/thrsprot/public_html/admin/pages-logout.php on line 3
+[17-Dec-2024 23:50:52 America/Boise] PHP Warning:  session_destroy(): Trying to destroy uninitialized session in /home1/thrsprot/public_html/admin/pages-logout.php on line 8
+[18-Dec-2024 00:09:26 America/Boise] PHP Warning:  Undefined array key "user_name" in /home1/thrsprot/public_html/admin/top_bar.php on line 6
+[18-Dec-2024 00:09:49 America/Boise] PHP Warning:  Undefined array key "user_name" in /home1/thrsprot/public_html/admin/top_bar.php on line 6
+[18-Dec-2024 00:09:52 America/Boise] PHP Warning:  Undefined array key "user_name" in /home1/thrsprot/public_html/admin/top_bar.php on line 6
+[18-Dec-2024 00:09:54 America/Boise] PHP Warning:  Undefined array key "user_name" in /home1/thrsprot/public_html/admin/top_bar.php on line 6
+[23-Dec-2024 01:30:58 America/Boise] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home1/thrsprot/public_html/admin/index.php:11) in /home1/thrsprot/public_html/admin/side_nav.php on line 303
+[23-Dec-2024 01:31:58 America/Boise] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home1/thrsprot/public_html/admin/index.php:11) in /home1/thrsprot/public_html/admin/side_nav.php on line 303
+[23-Dec-2024 01:32:11 America/Boise] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home1/thrsprot/public_html/admin/index.php:11) in /home1/thrsprot/public_html/admin/side_nav.php on line 303
+[03-Mar-2025 11:19:03 UTC] PHP Parse error:  Unclosed '{' on line 5 in /home/g679kmkifpi3/public_html/luckydraw_admin/side_nav.php on line 309
+[03-Mar-2025 11:24:40 UTC] PHP Parse error:  Unclosed '{' on line 5 in /home/g679kmkifpi3/public_html/luckydraw_admin/side_nav.php on line 309
+[03-Mar-2025 11:35:26 UTC] PHP Parse error:  Unclosed '{' on line 5 in /home/g679kmkifpi3/public_html/luckydraw_admin/side_nav.php on line 309
+[03-Mar-2025 11:35:52 UTC] PHP Parse error:  Unclosed '{' on line 5 in /home/g679kmkifpi3/public_html/luckydraw_admin/side_nav.php on line 309
+[03-Mar-2025 11:40:46 UTC] PHP Parse error:  Unclosed '{' on line 5 in /home/g679kmkifpi3/public_html/luckydraw_admin/side_nav.php on line 309
+[03-Mar-2025 11:44:11 UTC] PHP Parse error:  Unclosed '{' on line 5 in /home/g679kmkifpi3/public_html/luckydraw_admin/side_nav.php on line 309
+[03-Mar-2025 11:47:17 UTC] PHP Parse error:  Unclosed '{' on line 5 in /home/g679kmkifpi3/public_html/luckydraw_admin/side_nav.php on line 309
+[03-Mar-2025 11:47:51 UTC] PHP Parse error:  Unclosed '{' on line 5 in /home/g679kmkifpi3/public_html/luckydraw_admin/side_nav.php on line 309
+[03-Mar-2025 11:47:52 UTC] PHP Parse error:  Unclosed '{' on line 5 in /home/g679kmkifpi3/public_html/luckydraw_admin/side_nav.php on line 309
+[03-Mar-2025 11:47:53 UTC] PHP Parse error:  Unclosed '{' on line 5 in /home/g679kmkifpi3/public_html/luckydraw_admin/side_nav.php on line 309
+[03-Mar-2025 11:47:55 UTC] PHP Parse error:  Unclosed '{' on line 5 in /home/g679kmkifpi3/public_html/luckydraw_admin/side_nav.php on line 309
+[03-Mar-2025 11:47:56 UTC] PHP Parse error:  Unclosed '{' on line 5 in /home/g679kmkifpi3/public_html/luckydraw_admin/side_nav.php on line 309
+[03-Mar-2025 11:48:01 UTC] PHP Parse error:  Unclosed '{' on line 5 in /home/g679kmkifpi3/public_html/luckydraw_admin/side_nav.php on line 309
+[03-Mar-2025 11:48:03 UTC] PHP Parse error:  Unclosed '{' on line 5 in /home/g679kmkifpi3/public_html/luckydraw_admin/side_nav.php on line 309
+[03-Mar-2025 11:48:18 UTC] PHP Parse error:  Unclosed '{' on line 5 in /home/g679kmkifpi3/public_html/luckydraw_admin/side_nav.php on line 309
+[03-Mar-2025 11:55:34 UTC] PHP Parse error:  Unclosed '{' on line 5 in /home/g679kmkifpi3/public_html/luckydraw_admin/side_nav.php on line 309
+[03-Mar-2025 11:56:34 UTC] PHP Parse error:  syntax error, unexpected token "<", expecting end of file in /home/g679kmkifpi3/public_html/luckydraw_admin/index.php on line 7
+[03-Mar-2025 11:56:48 UTC] PHP Parse error:  Unclosed '{' on line 5 in /home/g679kmkifpi3/public_html/luckydraw_admin/side_nav.php on line 309
+[03-Mar-2025 11:57:40 UTC] PHP Parse error:  Unclosed '{' on line 5 in /home/g679kmkifpi3/public_html/luckydraw_admin/side_nav.php on line 309
+[03-Mar-2025 11:57:42 UTC] PHP Parse error:  Unclosed '{' on line 5 in /home/g679kmkifpi3/public_html/luckydraw_admin/side_nav.php on line 309
+[03-Mar-2025 11:57:44 UTC] PHP Parse error:  Unclosed '{' on line 5 in /home/g679kmkifpi3/public_html/luckydraw_admin/side_nav.php on line 309
+[03-Mar-2025 11:58:13 UTC] PHP Parse error:  Unclosed '{' on line 5 in /home/g679kmkifpi3/public_html/luckydraw_admin/side_nav.php on line 309
+[03-Mar-2025 12:00:27 UTC] PHP Parse error:  Unclosed '{' on line 5 in /home/g679kmkifpi3/public_html/luckydraw_admin/side_nav.php on line 309
+[03-Mar-2025 12:00:28 UTC] PHP Parse error:  Unclosed '{' on line 5 in /home/g679kmkifpi3/public_html/luckydraw_admin/side_nav.php on line 309
+[03-Mar-2025 12:00:29 UTC] PHP Parse error:  Unclosed '{' on line 5 in /home/g679kmkifpi3/public_html/luckydraw_admin/side_nav.php on line 309
+[03-Mar-2025 12:00:29 UTC] PHP Parse error:  Unclosed '{' on line 5 in /home/g679kmkifpi3/public_html/luckydraw_admin/side_nav.php on line 309
+[03-Mar-2025 12:02:33 UTC] PHP Parse error:  Unclosed '{' on line 5 in /home/g679kmkifpi3/public_html/luckydraw_admin/side_nav.php on line 309
+[03-Mar-2025 12:05:25 UTC] PHP Parse error:  Unclosed '{' on line 5 in /home/g679kmkifpi3/public_html/luckydraw_admin/side_nav.php on line 309
+[03-Mar-2025 12:16:30 UTC] PHP Parse error:  Unclosed '{' on line 5 in /home/g679kmkifpi3/public_html/luckydraw_admin/side_nav.php on line 309
+[03-Mar-2025 12:17:32 UTC] PHP Parse error:  Unclosed '{' on line 5 in /home/g679kmkifpi3/public_html/luckydraw_admin/side_nav.php on line 309
+[03-Mar-2025 12:17:41 UTC] PHP Parse error:  Unclosed '{' on line 5 in /home/g679kmkifpi3/public_html/luckydraw_admin/side_nav.php on line 309
+[03-Mar-2025 12:17:55 UTC] PHP Parse error:  Unclosed '{' on line 5 in /home/g679kmkifpi3/public_html/luckydraw_admin/side_nav.php on line 309
+[03-Mar-2025 12:18:20 UTC] PHP Parse error:  Unclosed '{' on line 5 in /home/g679kmkifpi3/public_html/luckydraw_admin/side_nav.php on line 309
+[03-Mar-2025 12:18:32 UTC] PHP Parse error:  Unclosed '{' on line 5 in /home/g679kmkifpi3/public_html/luckydraw_admin/side_nav.php on line 309
+[03-Mar-2025 12:18:33 UTC] PHP Parse error:  Unclosed '{' on line 5 in /home/g679kmkifpi3/public_html/luckydraw_admin/side_nav.php on line 309
+[03-Mar-2025 12:18:34 UTC] PHP Parse error:  Unclosed '{' on line 5 in /home/g679kmkifpi3/public_html/luckydraw_admin/side_nav.php on line 309
+[03-Mar-2025 12:18:34 UTC] PHP Parse error:  Unclosed '{' on line 5 in /home/g679kmkifpi3/public_html/luckydraw_admin/side_nav.php on line 309
+[03-Mar-2025 12:18:34 UTC] PHP Parse error:  Unclosed '{' on line 5 in /home/g679kmkifpi3/public_html/luckydraw_admin/side_nav.php on line 309
+[03-Mar-2025 12:18:34 UTC] PHP Parse error:  Unclosed '{' on line 5 in /home/g679kmkifpi3/public_html/luckydraw_admin/side_nav.php on line 309
+[03-Mar-2025 12:18:35 UTC] PHP Parse error:  Unclosed '{' on line 5 in /home/g679kmkifpi3/public_html/luckydraw_admin/side_nav.php on line 309
+[03-Mar-2025 12:18:35 UTC] PHP Parse error:  Unclosed '{' on line 5 in /home/g679kmkifpi3/public_html/luckydraw_admin/side_nav.php on line 309
+[03-Mar-2025 12:18:35 UTC] PHP Parse error:  Unclosed '{' on line 5 in /home/g679kmkifpi3/public_html/luckydraw_admin/side_nav.php on line 309
+[03-Mar-2025 12:18:36 UTC] PHP Parse error:  Unclosed '{' on line 5 in /home/g679kmkifpi3/public_html/luckydraw_admin/side_nav.php on line 309
+[03-Mar-2025 12:18:36 UTC] PHP Parse error:  Unclosed '{' on line 5 in /home/g679kmkifpi3/public_html/luckydraw_admin/side_nav.php on line 309
+[03-Mar-2025 12:19:39 UTC] PHP Parse error:  Unclosed '{' on line 5 in /home/g679kmkifpi3/public_html/luckydraw_admin/side_nav.php on line 309
+[03-Mar-2025 12:19:59 UTC] PHP Parse error:  Unclosed '{' on line 5 in /home/g679kmkifpi3/public_html/luckydraw_admin/side_nav.php on line 309
+[03-Mar-2025 12:20:04 UTC] PHP Parse error:  Unclosed '{' on line 5 in /home/g679kmkifpi3/public_html/luckydraw_admin/side_nav.php on line 309
+[03-Mar-2025 12:20:06 UTC] PHP Parse error:  Unclosed '{' on line 5 in /home/g679kmkifpi3/public_html/luckydraw_admin/side_nav.php on line 309
+[03-Mar-2025 12:23:11 UTC] PHP Parse error:  Unclosed '{' on line 5 in /home/g679kmkifpi3/public_html/luckydraw_admin/side_nav.php on line 309
+[03-Mar-2025 12:23:24 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active (started from /home/g679kmkifpi3/public_html/luckydraw_admin/index.php on line 3) in /home/g679kmkifpi3/public_html/luckydraw_admin/top_bar.php on line 3
+[03-Mar-2025 12:24:05 UTC] PHP Parse error:  Unclosed '{' on line 5 in /home/g679kmkifpi3/public_html/luckydraw_admin/side_nav.php on line 309
+[03-Mar-2025 12:24:07 UTC] PHP Parse error:  Unclosed '{' on line 5 in /home/g679kmkifpi3/public_html/luckydraw_admin/side_nav.php on line 309
+[03-Mar-2025 12:24:07 UTC] PHP Parse error:  Unclosed '{' on line 5 in /home/g679kmkifpi3/public_html/luckydraw_admin/side_nav.php on line 309
+[03-Mar-2025 12:24:20 UTC] PHP Parse error:  Unclosed '{' on line 5 in /home/g679kmkifpi3/public_html/luckydraw_admin/side_nav.php on line 309
+[03-Mar-2025 12:25:28 UTC] PHP Parse error:  Unclosed '{' on line 7 in /home/g679kmkifpi3/public_html/luckydraw_admin/side_nav.php on line 311
+[03-Mar-2025 12:25:29 UTC] PHP Parse error:  Unclosed '{' on line 7 in /home/g679kmkifpi3/public_html/luckydraw_admin/side_nav.php on line 311
+[03-Mar-2025 12:25:30 UTC] PHP Parse error:  Unclosed '{' on line 7 in /home/g679kmkifpi3/public_html/luckydraw_admin/side_nav.php on line 311
+[03-Mar-2025 12:25:31 UTC] PHP Parse error:  Unclosed '{' on line 7 in /home/g679kmkifpi3/public_html/luckydraw_admin/side_nav.php on line 311
+[03-Mar-2025 12:25:33 UTC] PHP Parse error:  Unclosed '{' on line 7 in /home/g679kmkifpi3/public_html/luckydraw_admin/side_nav.php on line 311
+[03-Mar-2025 12:29:06 UTC] PHP Parse error:  Unclosed '{' on line 7 in /home/g679kmkifpi3/public_html/luckydraw_admin/side_nav.php on line 311
+[03-Mar-2025 12:29:54 UTC] PHP Parse error:  Unclosed '{' on line 7 in /home/g679kmkifpi3/public_html/luckydraw_admin/side_nav.php on line 311
+[04-Mar-2025 05:28:59 UTC] PHP Parse error:  Unclosed '{' on line 7 in /home/g679kmkifpi3/public_html/luckydraw_admin/side_nav.php on line 311
+[04-Mar-2025 05:29:34 UTC] PHP Parse error:  Unclosed '{' on line 7 in /home/g679kmkifpi3/public_html/luckydraw_admin/side_nav.php on line 311
+[04-Mar-2025 05:29:35 UTC] PHP Parse error:  Unclosed '{' on line 7 in /home/g679kmkifpi3/public_html/luckydraw_admin/side_nav.php on line 311
+[04-Mar-2025 05:29:36 UTC] PHP Parse error:  Unclosed '{' on line 7 in /home/g679kmkifpi3/public_html/luckydraw_admin/side_nav.php on line 311
+[04-Mar-2025 05:29:39 UTC] PHP Parse error:  Unclosed '{' on line 7 in /home/g679kmkifpi3/public_html/luckydraw_admin/side_nav.php on line 311
+[04-Mar-2025 05:30:00 UTC] PHP Parse error:  Unclosed '{' on line 7 in /home/g679kmkifpi3/public_html/luckydraw_admin/side_nav.php on line 311
+[04-Mar-2025 05:30:03 UTC] PHP Parse error:  Unclosed '{' on line 7 in /home/g679kmkifpi3/public_html/luckydraw_admin/side_nav.php on line 311
+[04-Mar-2025 05:30:04 UTC] PHP Parse error:  Unclosed '{' on line 7 in /home/g679kmkifpi3/public_html/luckydraw_admin/side_nav.php on line 311
+[04-Mar-2025 05:30:05 UTC] PHP Parse error:  Unclosed '{' on line 7 in /home/g679kmkifpi3/public_html/luckydraw_admin/side_nav.php on line 311
+[04-Mar-2025 05:30:05 UTC] PHP Parse error:  Unclosed '{' on line 7 in /home/g679kmkifpi3/public_html/luckydraw_admin/side_nav.php on line 311
+[04-Mar-2025 05:30:06 UTC] PHP Parse error:  Unclosed '{' on line 7 in /home/g679kmkifpi3/public_html/luckydraw_admin/side_nav.php on line 311
+[04-Mar-2025 05:30:49 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active (started from /home/g679kmkifpi3/public_html/luckydraw_admin/index.php on line 3) in /home/g679kmkifpi3/public_html/luckydraw_admin/top_bar.php on line 3
+[04-Mar-2025 05:32:15 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active (started from /home/g679kmkifpi3/public_html/luckydraw_admin/index.php on line 3) in /home/g679kmkifpi3/public_html/luckydraw_admin/top_bar.php on line 3
+[04-Mar-2025 05:32:21 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active (started from /home/g679kmkifpi3/public_html/luckydraw_admin/create-user.php on line 2) in /home/g679kmkifpi3/public_html/luckydraw_admin/top_bar.php on line 3
+[04-Mar-2025 05:32:22 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active (started from /home/g679kmkifpi3/public_html/luckydraw_admin/User-list.php on line 2) in /home/g679kmkifpi3/public_html/luckydraw_admin/top_bar.php on line 3
+[04-Mar-2025 05:32:24 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active (started from /home/g679kmkifpi3/public_html/luckydraw_admin/set_gift_price.php on line 2) in /home/g679kmkifpi3/public_html/luckydraw_admin/top_bar.php on line 3
+[04-Mar-2025 05:32:26 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active (started from /home/g679kmkifpi3/public_html/luckydraw_admin/banner-upload.php on line 2) in /home/g679kmkifpi3/public_html/luckydraw_admin/top_bar.php on line 3
+[04-Mar-2025 05:32:34 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active (started from /home/g679kmkifpi3/public_html/luckydraw_admin/index.php on line 3) in /home/g679kmkifpi3/public_html/luckydraw_admin/top_bar.php on line 3
+[04-Mar-2025 05:33:51 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active (started from /home/g679kmkifpi3/public_html/luckydraw_admin/index.php on line 3) in /home/g679kmkifpi3/public_html/luckydraw_admin/top_bar.php on line 3
+[04-Mar-2025 05:34:38 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active (started from /home/g679kmkifpi3/public_html/luckydraw_admin/index.php on line 3) in /home/g679kmkifpi3/public_html/luckydraw_admin/top_bar.php on line 3
+[04-Mar-2025 05:35:05 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active (started from /home/g679kmkifpi3/public_html/luckydraw_admin/index.php on line 3) in /home/g679kmkifpi3/public_html/luckydraw_admin/top_bar.php on line 3
+[04-Mar-2025 05:35:44 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active (started from /home/g679kmkifpi3/public_html/luckydraw_admin/index.php on line 3) in /home/g679kmkifpi3/public_html/luckydraw_admin/top_bar.php on line 3
+[04-Mar-2025 05:36:45 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active (started from /home/g679kmkifpi3/public_html/luckydraw_admin/index.php on line 3) in /home/g679kmkifpi3/public_html/luckydraw_admin/top_bar.php on line 3
+[04-Mar-2025 05:36:46 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active (started from /home/g679kmkifpi3/public_html/luckydraw_admin/index.php on line 3) in /home/g679kmkifpi3/public_html/luckydraw_admin/top_bar.php on line 3
+[04-Mar-2025 05:36:58 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active (started from /home/g679kmkifpi3/public_html/luckydraw_admin/index.php on line 3) in /home/g679kmkifpi3/public_html/luckydraw_admin/top_bar.php on line 3
+[04-Mar-2025 05:37:14 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active (started from /home/g679kmkifpi3/public_html/luckydraw_admin/index.php on line 3) in /home/g679kmkifpi3/public_html/luckydraw_admin/top_bar.php on line 3
+[04-Mar-2025 05:37:16 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active (started from /home/g679kmkifpi3/public_html/luckydraw_admin/index.php on line 3) in /home/g679kmkifpi3/public_html/luckydraw_admin/top_bar.php on line 3
+[04-Mar-2025 05:37:30 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active (started from /home/g679kmkifpi3/public_html/luckydraw_admin/index.php on line 3) in /home/g679kmkifpi3/public_html/luckydraw_admin/top_bar.php on line 3
+[04-Mar-2025 05:38:45 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active (started from /home/g679kmkifpi3/public_html/luckydraw_admin/index.php on line 3) in /home/g679kmkifpi3/public_html/luckydraw_admin/top_bar.php on line 3
+[04-Mar-2025 05:38:46 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active (started from /home/g679kmkifpi3/public_html/luckydraw_admin/index.php on line 3) in /home/g679kmkifpi3/public_html/luckydraw_admin/top_bar.php on line 3
+[04-Mar-2025 05:38:47 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active (started from /home/g679kmkifpi3/public_html/luckydraw_admin/index.php on line 3) in /home/g679kmkifpi3/public_html/luckydraw_admin/top_bar.php on line 3
+[04-Mar-2025 05:38:48 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active (started from /home/g679kmkifpi3/public_html/luckydraw_admin/index.php on line 3) in /home/g679kmkifpi3/public_html/luckydraw_admin/top_bar.php on line 3
+[04-Mar-2025 05:39:00 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active (started from /home/g679kmkifpi3/public_html/luckydraw_admin/index.php on line 3) in /home/g679kmkifpi3/public_html/luckydraw_admin/top_bar.php on line 3
+[04-Mar-2025 05:39:07 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active (started from /home/g679kmkifpi3/public_html/luckydraw_admin/index.php on line 3) in /home/g679kmkifpi3/public_html/luckydraw_admin/top_bar.php on line 3
+[04-Mar-2025 05:39:09 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active (started from /home/g679kmkifpi3/public_html/luckydraw_admin/index.php on line 3) in /home/g679kmkifpi3/public_html/luckydraw_admin/top_bar.php on line 3
+[04-Mar-2025 05:39:10 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active (started from /home/g679kmkifpi3/public_html/luckydraw_admin/index.php on line 3) in /home/g679kmkifpi3/public_html/luckydraw_admin/top_bar.php on line 3
+[04-Mar-2025 05:41:07 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active (started from /home/g679kmkifpi3/public_html/luckydraw_admin/index.php on line 3) in /home/g679kmkifpi3/public_html/luckydraw_admin/top_bar.php on line 3
+[04-Mar-2025 05:41:11 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active (started from /home/g679kmkifpi3/public_html/luckydraw_admin/index.php on line 3) in /home/g679kmkifpi3/public_html/luckydraw_admin/top_bar.php on line 3
+[04-Mar-2025 05:43:28 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active (started from /home/g679kmkifpi3/public_html/luckydraw_admin/index.php on line 3) in /home/g679kmkifpi3/public_html/luckydraw_admin/top_bar.php on line 3
+[04-Mar-2025 05:43:31 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active (started from /home/g679kmkifpi3/public_html/luckydraw_admin/index.php on line 3) in /home/g679kmkifpi3/public_html/luckydraw_admin/top_bar.php on line 3
+[04-Mar-2025 05:43:44 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active (started from /home/g679kmkifpi3/public_html/luckydraw_admin/index.php on line 3) in /home/g679kmkifpi3/public_html/luckydraw_admin/top_bar.php on line 3
+[04-Mar-2025 05:44:10 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active (started from /home/g679kmkifpi3/public_html/luckydraw_admin/index.php on line 3) in /home/g679kmkifpi3/public_html/luckydraw_admin/top_bar.php on line 3
+[04-Mar-2025 05:44:11 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active (started from /home/g679kmkifpi3/public_html/luckydraw_admin/index.php on line 3) in /home/g679kmkifpi3/public_html/luckydraw_admin/top_bar.php on line 3
+[04-Mar-2025 05:44:12 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active (started from /home/g679kmkifpi3/public_html/luckydraw_admin/index.php on line 3) in /home/g679kmkifpi3/public_html/luckydraw_admin/top_bar.php on line 3
+[04-Mar-2025 05:44:23 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active (started from /home/g679kmkifpi3/public_html/luckydraw_admin/index.php on line 3) in /home/g679kmkifpi3/public_html/luckydraw_admin/top_bar.php on line 3
+[04-Mar-2025 05:44:44 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active (started from /home/g679kmkifpi3/public_html/luckydraw_admin/index.php on line 3) in /home/g679kmkifpi3/public_html/luckydraw_admin/top_bar.php on line 3
+[04-Mar-2025 05:44:45 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active (started from /home/g679kmkifpi3/public_html/luckydraw_admin/index.php on line 3) in /home/g679kmkifpi3/public_html/luckydraw_admin/top_bar.php on line 3
+[04-Mar-2025 05:44:54 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active (started from /home/g679kmkifpi3/public_html/luckydraw_admin/index.php on line 3) in /home/g679kmkifpi3/public_html/luckydraw_admin/top_bar.php on line 3
+[04-Mar-2025 05:45:05 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active (started from /home/g679kmkifpi3/public_html/luckydraw_admin/index.php on line 3) in /home/g679kmkifpi3/public_html/luckydraw_admin/top_bar.php on line 3
+[04-Mar-2025 05:45:13 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active (started from /home/g679kmkifpi3/public_html/luckydraw_admin/page_registration_toggle.php on line 2) in /home/g679kmkifpi3/public_html/luckydraw_admin/top_bar.php on line 3
+[04-Mar-2025 05:46:50 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active (started from /home/g679kmkifpi3/public_html/luckydraw_admin/index.php on line 3) in /home/g679kmkifpi3/public_html/luckydraw_admin/top_bar.php on line 3
+[04-Mar-2025 05:52:23 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active (started from /home/g679kmkifpi3/public_html/luckydraw_admin/index.php on line 3) in /home/g679kmkifpi3/public_html/luckydraw_admin/top_bar.php on line 3
+[04-Mar-2025 05:52:26 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active (started from /home/g679kmkifpi3/public_html/luckydraw_admin/index.php on line 3) in /home/g679kmkifpi3/public_html/luckydraw_admin/top_bar.php on line 3
+[04-Mar-2025 05:53:01 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active (started from /home/g679kmkifpi3/public_html/luckydraw_admin/index.php on line 3) in /home/g679kmkifpi3/public_html/luckydraw_admin/top_bar.php on line 3
+[04-Mar-2025 05:53:10 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active (started from /home/g679kmkifpi3/public_html/luckydraw_admin/banner-upload.php on line 2) in /home/g679kmkifpi3/public_html/luckydraw_admin/top_bar.php on line 3
+[04-Mar-2025 05:53:22 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active (started from /home/g679kmkifpi3/public_html/luckydraw_admin/create-user.php on line 2) in /home/g679kmkifpi3/public_html/luckydraw_admin/top_bar.php on line 3
+[04-Mar-2025 05:53:24 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active (started from /home/g679kmkifpi3/public_html/luckydraw_admin/User-list.php on line 2) in /home/g679kmkifpi3/public_html/luckydraw_admin/top_bar.php on line 3
+[07-Mar-2025 11:37:59 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active (started from /home/g679kmkifpi3/public_html/luckydraw_admin/index.php on line 3) in /home/g679kmkifpi3/public_html/luckydraw_admin/top_bar.php on line 3
+[07-Mar-2025 11:38:37 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active (started from /home/g679kmkifpi3/public_html/luckydraw_admin/create-user.php on line 2) in /home/g679kmkifpi3/public_html/luckydraw_admin/top_bar.php on line 3
+[07-Mar-2025 11:38:39 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active (started from /home/g679kmkifpi3/public_html/luckydraw_admin/User-list.php on line 2) in /home/g679kmkifpi3/public_html/luckydraw_admin/top_bar.php on line 3
+[07-Mar-2025 11:38:40 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active (started from /home/g679kmkifpi3/public_html/luckydraw_admin/set_gift_price.php on line 2) in /home/g679kmkifpi3/public_html/luckydraw_admin/top_bar.php on line 3
+[07-Mar-2025 11:39:11 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active (started from /home/g679kmkifpi3/public_html/luckydraw_admin/banner-upload.php on line 2) in /home/g679kmkifpi3/public_html/luckydraw_admin/top_bar.php on line 3
+[07-Mar-2025 11:39:14 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active (started from /home/g679kmkifpi3/public_html/luckydraw_admin/claim-message.php on line 2) in /home/g679kmkifpi3/public_html/luckydraw_admin/top_bar.php on line 3
+[07-Mar-2025 11:39:24 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active (started from /home/g679kmkifpi3/public_html/luckydraw_admin/imei-check.php on line 2) in /home/g679kmkifpi3/public_html/luckydraw_admin/top_bar.php on line 3
+[07-Mar-2025 11:39:26 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active (started from /home/g679kmkifpi3/public_html/luckydraw_admin/check-gift.php on line 2) in /home/g679kmkifpi3/public_html/luckydraw_admin/top_bar.php on line 3
+[07-Mar-2025 11:39:27 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active (started from /home/g679kmkifpi3/public_html/luckydraw_admin/page_update_imei_gift.php on line 2) in /home/g679kmkifpi3/public_html/luckydraw_admin/top_bar.php on line 3
+[07-Mar-2025 11:39:29 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active (started from /home/g679kmkifpi3/public_html/luckydraw_admin/registration-list.php on line 2) in /home/g679kmkifpi3/public_html/luckydraw_admin/top_bar.php on line 3
+[07-Mar-2025 11:40:19 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active (started from /home/g679kmkifpi3/public_html/luckydraw_admin/index.php on line 3) in /home/g679kmkifpi3/public_html/luckydraw_admin/top_bar.php on line 3
+[11-Mar-2025 06:47:46 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active (started from /home/g679kmkifpi3/public_html/luckydraw_admin/index.php on line 3) in /home/g679kmkifpi3/public_html/luckydraw_admin/top_bar.php on line 3
+[11-Mar-2025 06:47:50 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active (started from /home/g679kmkifpi3/public_html/luckydraw_admin/page_registration_toggle.php on line 2) in /home/g679kmkifpi3/public_html/luckydraw_admin/top_bar.php on line 3
+[11-Mar-2025 06:47:52 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active (started from /home/g679kmkifpi3/public_html/luckydraw_admin/page_claim_toggle.php on line 2) in /home/g679kmkifpi3/public_html/luckydraw_admin/top_bar.php on line 3
+[11-Mar-2025 06:47:56 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active (started from /home/g679kmkifpi3/public_html/luckydraw_admin/page_registration_toggle.php on line 2) in /home/g679kmkifpi3/public_html/luckydraw_admin/top_bar.php on line 3
+[11-Mar-2025 07:06:56 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active (started from /home/g679kmkifpi3/public_html/luckydraw_admin/page_claim_toggle.php on line 2) in /home/g679kmkifpi3/public_html/luckydraw_admin/top_bar.php on line 3
+[11-Mar-2025 07:07:02 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active (started from /home/g679kmkifpi3/public_html/luckydraw_admin/page_registration_toggle.php on line 2) in /home/g679kmkifpi3/public_html/luckydraw_admin/top_bar.php on line 3
+[11-Mar-2025 07:20:46 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active (started from /home/g679kmkifpi3/public_html/luckydraw_admin/index.php on line 3) in /home/g679kmkifpi3/public_html/luckydraw_admin/top_bar.php on line 3
+[11-Mar-2025 07:24:27 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active (started from /home/g679kmkifpi3/public_html/luckydraw_admin/page_update_imei_gift.php on line 2) in /home/g679kmkifpi3/public_html/luckydraw_admin/top_bar.php on line 3
+[11-Mar-2025 07:25:43 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active (started from /home/g679kmkifpi3/public_html/luckydraw_admin/banner-upload.php on line 2) in /home/g679kmkifpi3/public_html/luckydraw_admin/top_bar.php on line 3
+[11-Mar-2025 07:25:52 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active (started from /home/g679kmkifpi3/public_html/luckydraw_admin/create-user.php on line 2) in /home/g679kmkifpi3/public_html/luckydraw_admin/top_bar.php on line 3
+[11-Mar-2025 07:27:10 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active (started from /home/g679kmkifpi3/public_html/luckydraw_admin/User-list.php on line 2) in /home/g679kmkifpi3/public_html/luckydraw_admin/top_bar.php on line 3
+[11-Mar-2025 09:13:12 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active (started from /home/g679kmkifpi3/public_html/luckydraw_admin/index.php on line 3) in /home/g679kmkifpi3/public_html/luckydraw_admin/top_bar.php on line 3
+[11-Mar-2025 09:13:14 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active (started from /home/g679kmkifpi3/public_html/luckydraw_admin/create-user.php on line 2) in /home/g679kmkifpi3/public_html/luckydraw_admin/top_bar.php on line 3
+[11-Mar-2025 09:13:19 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active (started from /home/g679kmkifpi3/public_html/luckydraw_admin/User-list.php on line 2) in /home/g679kmkifpi3/public_html/luckydraw_admin/top_bar.php on line 3
+[11-Mar-2025 09:13:21 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active (started from /home/g679kmkifpi3/public_html/luckydraw_admin/set_gift_price.php on line 2) in /home/g679kmkifpi3/public_html/luckydraw_admin/top_bar.php on line 3
+[11-Mar-2025 09:15:03 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active (started from /home/g679kmkifpi3/public_html/luckydraw_admin/set_gift_price.php on line 2) in /home/g679kmkifpi3/public_html/luckydraw_admin/top_bar.php on line 3
+[11-Mar-2025 09:15:12 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active (started from /home/g679kmkifpi3/public_html/luckydraw_admin/set_gift_price.php on line 2) in /home/g679kmkifpi3/public_html/luckydraw_admin/top_bar.php on line 3
+[11-Mar-2025 09:15:28 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active (started from /home/g679kmkifpi3/public_html/luckydraw_admin/set_gift_price.php on line 2) in /home/g679kmkifpi3/public_html/luckydraw_admin/top_bar.php on line 3
+[11-Mar-2025 09:15:41 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active (started from /home/g679kmkifpi3/public_html/luckydraw_admin/index.php on line 3) in /home/g679kmkifpi3/public_html/luckydraw_admin/top_bar.php on line 3
+[11-Mar-2025 09:15:53 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active (started from /home/g679kmkifpi3/public_html/luckydraw_admin/claim-list.php on line 2) in /home/g679kmkifpi3/public_html/luckydraw_admin/top_bar.php on line 3
+[11-Mar-2025 09:16:01 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active (started from /home/g679kmkifpi3/public_html/luckydraw_admin/page_update_imei_gift.php on line 2) in /home/g679kmkifpi3/public_html/luckydraw_admin/top_bar.php on line 3
+[11-Mar-2025 09:16:05 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active (started from /home/g679kmkifpi3/public_html/luckydraw_admin/set_gift_price.php on line 2) in /home/g679kmkifpi3/public_html/luckydraw_admin/top_bar.php on line 3
+[11-Mar-2025 09:16:10 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active (started from /home/g679kmkifpi3/public_html/luckydraw_admin/set_gift_price.php on line 2) in /home/g679kmkifpi3/public_html/luckydraw_admin/top_bar.php on line 3
+[11-Mar-2025 09:16:11 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active (started from /home/g679kmkifpi3/public_html/luckydraw_admin/set_gift_price.php on line 2) in /home/g679kmkifpi3/public_html/luckydraw_admin/top_bar.php on line 3
+[11-Mar-2025 09:16:34 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active (started from /home/g679kmkifpi3/public_html/luckydraw_admin/index.php on line 3) in /home/g679kmkifpi3/public_html/luckydraw_admin/top_bar.php on line 3
+[11-Mar-2025 09:16:41 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active (started from /home/g679kmkifpi3/public_html/luckydraw_admin/check-gift.php on line 2) in /home/g679kmkifpi3/public_html/luckydraw_admin/top_bar.php on line 3
+[17-Mar-2025 08:51:37 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active (started from /home/g679kmkifpi3/public_html/luckydraw_admin/index.php on line 3) in /home/g679kmkifpi3/public_html/luckydraw_admin/top_bar.php on line 3
+[17-Mar-2025 08:54:03 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active (started from /home/g679kmkifpi3/public_html/luckydraw_admin/set_gift_price.php on line 2) in /home/g679kmkifpi3/public_html/luckydraw_admin/top_bar.php on line 3
+[17-Mar-2025 08:54:17 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active (started from /home/g679kmkifpi3/public_html/luckydraw_admin/index.php on line 3) in /home/g679kmkifpi3/public_html/luckydraw_admin/top_bar.php on line 3
+[17-Mar-2025 08:54:21 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active (started from /home/g679kmkifpi3/public_html/luckydraw_admin/User-list.php on line 2) in /home/g679kmkifpi3/public_html/luckydraw_admin/top_bar.php on line 3
+[17-Mar-2025 08:54:29 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active (started from /home/g679kmkifpi3/public_html/luckydraw_admin/create-user.php on line 2) in /home/g679kmkifpi3/public_html/luckydraw_admin/top_bar.php on line 3
+[17-Mar-2025 08:54:50 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active (started from /home/g679kmkifpi3/public_html/luckydraw_admin/banner-upload.php on line 2) in /home/g679kmkifpi3/public_html/luckydraw_admin/top_bar.php on line 3
+[17-Mar-2025 08:54:53 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active (started from /home/g679kmkifpi3/public_html/luckydraw_admin/index.php on line 3) in /home/g679kmkifpi3/public_html/luckydraw_admin/top_bar.php on line 3
+[21-Mar-2025 07:10:53 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active (started from /home/g679kmkifpi3/public_html/luckydraw_admin/index.php on line 3) in /home/g679kmkifpi3/public_html/luckydraw_admin/top_bar.php on line 3
+[21-Mar-2025 07:11:11 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active (started from /home/g679kmkifpi3/public_html/luckydraw_admin/create-user.php on line 2) in /home/g679kmkifpi3/public_html/luckydraw_admin/top_bar.php on line 3
+[21-Mar-2025 07:11:15 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active (started from /home/g679kmkifpi3/public_html/luckydraw_admin/index.php on line 3) in /home/g679kmkifpi3/public_html/luckydraw_admin/top_bar.php on line 3
+[03-Apr-2025 06:50:06 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active (started from /home/g679kmkifpi3/public_html/luckydraw_admin/index.php on line 3) in /home/g679kmkifpi3/public_html/luckydraw_admin/top_bar.php on line 3
+[03-Apr-2025 06:50:57 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active (started from /home/g679kmkifpi3/public_html/luckydraw_admin/page_registration_toggle.php on line 2) in /home/g679kmkifpi3/public_html/luckydraw_admin/top_bar.php on line 3
+[03-Apr-2025 06:51:06 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active (started from /home/g679kmkifpi3/public_html/luckydraw_admin/page_claim_toggle.php on line 2) in /home/g679kmkifpi3/public_html/luckydraw_admin/top_bar.php on line 3
+[03-Apr-2025 06:51:15 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active (started from /home/g679kmkifpi3/public_html/luckydraw_admin/single_imei_upload.php on line 2) in /home/g679kmkifpi3/public_html/luckydraw_admin/top_bar.php on line 3
+[03-Apr-2025 06:51:17 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active (started from /home/g679kmkifpi3/public_html/luckydraw_admin/bulk_imei_upload.php on line 2) in /home/g679kmkifpi3/public_html/luckydraw_admin/top_bar.php on line 3
+[03-Apr-2025 06:51:19 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active (started from /home/g679kmkifpi3/public_html/luckydraw_admin/bulk_imei_upload.php on line 2) in /home/g679kmkifpi3/public_html/luckydraw_admin/top_bar.php on line 3
+[10-Apr-2025 09:52:47 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active (started from /home/g679kmkifpi3/public_html/luckydraw_admin/index.php on line 3) in /home/g679kmkifpi3/public_html/luckydraw_admin/top_bar.php on line 3
+[05-Sep-2025 09:17:49 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active (started from /home/g679kmkifpi3/public_html/luckydraw_admin/index.php on line 3) in /home/g679kmkifpi3/public_html/luckydraw_admin/top_bar.php on line 3
+[05-Sep-2025 09:17:56 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active (started from /home/g679kmkifpi3/public_html/luckydraw_admin/User-list.php on line 2) in /home/g679kmkifpi3/public_html/luckydraw_admin/top_bar.php on line 3
+[05-Sep-2025 09:18:03 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active (started from /home/g679kmkifpi3/public_html/luckydraw_admin/set_gift_price.php on line 2) in /home/g679kmkifpi3/public_html/luckydraw_admin/top_bar.php on line 3
+[05-Sep-2025 09:18:08 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active (started from /home/g679kmkifpi3/public_html/luckydraw_admin/User-list.php on line 2) in /home/g679kmkifpi3/public_html/luckydraw_admin/top_bar.php on line 3
+[05-Sep-2025 09:18:38 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active (started from /home/g679kmkifpi3/public_html/luckydraw_admin/banner-upload.php on line 2) in /home/g679kmkifpi3/public_html/luckydraw_admin/top_bar.php on line 3
+[05-Sep-2025 09:18:43 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active (started from /home/g679kmkifpi3/public_html/luckydraw_admin/imei-check.php on line 2) in /home/g679kmkifpi3/public_html/luckydraw_admin/top_bar.php on line 3
+[05-Sep-2025 09:19:08 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active (started from /home/g679kmkifpi3/public_html/luckydraw_admin/winner_creative.php on line 2) in /home/g679kmkifpi3/public_html/luckydraw_admin/top_bar.php on line 3
+[05-Sep-2025 09:19:09 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active (started from /home/g679kmkifpi3/public_html/luckydraw_admin/winner_creative.php on line 2) in /home/g679kmkifpi3/public_html/luckydraw_admin/top_bar.php on line 3
+[05-Sep-2025 09:19:20 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active (started from /home/g679kmkifpi3/public_html/luckydraw_admin/winner_creative.php on line 2) in /home/g679kmkifpi3/public_html/luckydraw_admin/top_bar.php on line 3
+[05-Sep-2025 09:19:20 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active (started from /home/g679kmkifpi3/public_html/luckydraw_admin/winner_creative.php on line 2) in /home/g679kmkifpi3/public_html/luckydraw_admin/top_bar.php on line 3
+[05-Sep-2025 09:19:27 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active (started from /home/g679kmkifpi3/public_html/luckydraw_admin/page_registration_toggle.php on line 2) in /home/g679kmkifpi3/public_html/luckydraw_admin/top_bar.php on line 3
+[05-Sep-2025 09:19:34 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active (started from /home/g679kmkifpi3/public_html/luckydraw_admin/page_claim_toggle.php on line 2) in /home/g679kmkifpi3/public_html/luckydraw_admin/top_bar.php on line 3
+[05-Sep-2025 09:19:37 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active (started from /home/g679kmkifpi3/public_html/luckydraw_admin/index.php on line 3) in /home/g679kmkifpi3/public_html/luckydraw_admin/top_bar.php on line 3
+[05-Sep-2025 09:28:50 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active (started from /home/g679kmkifpi3/public_html/luckydraw_admin/create-user.php on line 2) in /home/g679kmkifpi3/public_html/luckydraw_admin/top_bar.php on line 3
+[05-Sep-2025 09:28:55 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active (started from /home/g679kmkifpi3/public_html/luckydraw_admin/User-list.php on line 2) in /home/g679kmkifpi3/public_html/luckydraw_admin/top_bar.php on line 3
+[05-Sep-2025 09:29:14 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active (started from /home/g679kmkifpi3/public_html/luckydraw_admin/set_gift_price.php on line 2) in /home/g679kmkifpi3/public_html/luckydraw_admin/top_bar.php on line 3
+[05-Sep-2025 09:29:15 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active (started from /home/g679kmkifpi3/public_html/luckydraw_admin/User-list.php on line 2) in /home/g679kmkifpi3/public_html/luckydraw_admin/top_bar.php on line 3
+[05-Sep-2025 09:29:18 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active (started from /home/g679kmkifpi3/public_html/luckydraw_admin/set_gift_price.php on line 2) in /home/g679kmkifpi3/public_html/luckydraw_admin/top_bar.php on line 3
+[05-Sep-2025 09:29:30 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active (started from /home/g679kmkifpi3/public_html/luckydraw_admin/User-list.php on line 2) in /home/g679kmkifpi3/public_html/luckydraw_admin/top_bar.php on line 3
+[05-Sep-2025 09:29:49 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active (started from /home/g679kmkifpi3/public_html/luckydraw_admin/index.php on line 3) in /home/g679kmkifpi3/public_html/luckydraw_admin/top_bar.php on line 3
+[05-Sep-2025 09:30:11 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active (started from /home/g679kmkifpi3/public_html/luckydraw_admin/banner-upload.php on line 2) in /home/g679kmkifpi3/public_html/luckydraw_admin/top_bar.php on line 3
+[05-Sep-2025 09:30:29 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active (started from /home/g679kmkifpi3/public_html/luckydraw_admin/claim-message.php on line 2) in /home/g679kmkifpi3/public_html/luckydraw_admin/top_bar.php on line 3
+[05-Sep-2025 09:30:46 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active (started from /home/g679kmkifpi3/public_html/luckydraw_admin/imei-check.php on line 2) in /home/g679kmkifpi3/public_html/luckydraw_admin/top_bar.php on line 3
+[05-Sep-2025 09:31:12 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active (started from /home/g679kmkifpi3/public_html/luckydraw_admin/check-gift.php on line 2) in /home/g679kmkifpi3/public_html/luckydraw_admin/top_bar.php on line 3
+[05-Sep-2025 09:31:30 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active (started from /home/g679kmkifpi3/public_html/luckydraw_admin/page_update_imei_gift.php on line 2) in /home/g679kmkifpi3/public_html/luckydraw_admin/top_bar.php on line 3
+[05-Sep-2025 09:31:46 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active (started from /home/g679kmkifpi3/public_html/luckydraw_admin/registration-list.php on line 2) in /home/g679kmkifpi3/public_html/luckydraw_admin/top_bar.php on line 3
+[05-Sep-2025 09:37:53 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active (started from /home/g679kmkifpi3/public_html/luckydraw_admin/claim-list.php on line 2) in /home/g679kmkifpi3/public_html/luckydraw_admin/top_bar.php on line 3
+[05-Sep-2025 09:38:40 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active (started from /home/g679kmkifpi3/public_html/luckydraw_admin/single_imei_upload.php on line 2) in /home/g679kmkifpi3/public_html/luckydraw_admin/top_bar.php on line 3
+[05-Sep-2025 09:38:59 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active (started from /home/g679kmkifpi3/public_html/luckydraw_admin/bulk_imei_upload.php on line 2) in /home/g679kmkifpi3/public_html/luckydraw_admin/top_bar.php on line 3
+[05-Sep-2025 09:39:00 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active (started from /home/g679kmkifpi3/public_html/luckydraw_admin/bulk_imei_upload.php on line 2) in /home/g679kmkifpi3/public_html/luckydraw_admin/top_bar.php on line 3
+[05-Sep-2025 09:41:30 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active (started from /home/g679kmkifpi3/public_html/luckydraw_admin/winner_creative.php on line 2) in /home/g679kmkifpi3/public_html/luckydraw_admin/top_bar.php on line 3
+[05-Sep-2025 09:41:30 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active (started from /home/g679kmkifpi3/public_html/luckydraw_admin/winner_creative.php on line 2) in /home/g679kmkifpi3/public_html/luckydraw_admin/top_bar.php on line 3
+[05-Sep-2025 09:42:12 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active (started from /home/g679kmkifpi3/public_html/luckydraw_admin/page_registration_toggle.php on line 2) in /home/g679kmkifpi3/public_html/luckydraw_admin/top_bar.php on line 3
+[05-Sep-2025 09:42:43 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active (started from /home/g679kmkifpi3/public_html/luckydraw_admin/index.php on line 3) in /home/g679kmkifpi3/public_html/luckydraw_admin/top_bar.php on line 3
+[05-Sep-2025 09:51:52 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active (started from /home/g679kmkifpi3/public_html/luckydraw_admin/index.php on line 3) in /home/g679kmkifpi3/public_html/luckydraw_admin/top_bar.php on line 3
+[05-Sep-2025 10:05:31 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active (started from /home/g679kmkifpi3/public_html/luckydraw_admin/index.php on line 3) in /home/g679kmkifpi3/public_html/luckydraw_admin/top_bar.php on line 3
+[05-Sep-2025 10:05:35 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active (started from /home/g679kmkifpi3/public_html/luckydraw_admin/bulk_imei_upload.php on line 2) in /home/g679kmkifpi3/public_html/luckydraw_admin/top_bar.php on line 3
+[05-Sep-2025 10:05:36 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active (started from /home/g679kmkifpi3/public_html/luckydraw_admin/bulk_imei_upload.php on line 2) in /home/g679kmkifpi3/public_html/luckydraw_admin/top_bar.php on line 3
+[05-Sep-2025 10:05:38 UTC] Clear table action received
+[05-Sep-2025 10:05:38 UTC] POST data: Array
+(
+    [action] => clear_table
+)
+
+[05-Sep-2025 10:05:38 UTC] Server request method: POST
+[05-Sep-2025 10:05:38 UTC] Attempting to send success response
+[05-Sep-2025 10:05:38 UTC] Success response sent: {"status":"success","message":"Table cleared successfully."}
+[05-Sep-2025 10:06:10 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active (started from /home/g679kmkifpi3/public_html/luckydraw_admin/index.php on line 3) in /home/g679kmkifpi3/public_html/luckydraw_admin/top_bar.php on line 3
+[05-Sep-2025 10:06:13 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active (started from /home/g679kmkifpi3/public_html/luckydraw_admin/bulk_imei_upload.php on line 2) in /home/g679kmkifpi3/public_html/luckydraw_admin/top_bar.php on line 3
+[05-Sep-2025 10:06:13 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active (started from /home/g679kmkifpi3/public_html/luckydraw_admin/bulk_imei_upload.php on line 2) in /home/g679kmkifpi3/public_html/luckydraw_admin/top_bar.php on line 3
+[05-Sep-2025 10:06:16 UTC] Clear table action received
+[05-Sep-2025 10:06:16 UTC] POST data: Array
+(
+    [action] => clear_table
+)
+
+[05-Sep-2025 10:06:16 UTC] Server request method: POST
+[05-Sep-2025 10:06:16 UTC] Attempting to send success response
+[05-Sep-2025 10:06:16 UTC] Success response sent: {"status":"success","message":"Table cleared successfully."}
+[05-Sep-2025 10:06:24 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active (started from /home/g679kmkifpi3/public_html/luckydraw_admin/index.php on line 3) in /home/g679kmkifpi3/public_html/luckydraw_admin/top_bar.php on line 3
+[05-Sep-2025 10:06:30 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active (started from /home/g679kmkifpi3/public_html/luckydraw_admin/single_imei_upload.php on line 2) in /home/g679kmkifpi3/public_html/luckydraw_admin/top_bar.php on line 3
+[05-Sep-2025 10:07:00 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active (started from /home/g679kmkifpi3/public_html/luckydraw_admin/single_imei_upload.php on line 2) in /home/g679kmkifpi3/public_html/luckydraw_admin/top_bar.php on line 3
+[05-Sep-2025 10:07:17 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active (started from /home/g679kmkifpi3/public_html/luckydraw_admin/bulk_imei_upload.php on line 2) in /home/g679kmkifpi3/public_html/luckydraw_admin/top_bar.php on line 3
+[05-Sep-2025 10:07:17 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active (started from /home/g679kmkifpi3/public_html/luckydraw_admin/bulk_imei_upload.php on line 2) in /home/g679kmkifpi3/public_html/luckydraw_admin/top_bar.php on line 3
+[05-Sep-2025 10:07:19 UTC] Clear table action received
+[05-Sep-2025 10:07:19 UTC] POST data: Array
+(
+    [action] => clear_table
+)
+
+[05-Sep-2025 10:07:19 UTC] Server request method: POST
+[05-Sep-2025 10:07:19 UTC] Attempting to send success response
+[05-Sep-2025 10:07:19 UTC] Success response sent: {"status":"success","message":"Table cleared successfully."}
+[05-Sep-2025 10:07:25 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active (started from /home/g679kmkifpi3/public_html/luckydraw_admin/index.php on line 3) in /home/g679kmkifpi3/public_html/luckydraw_admin/top_bar.php on line 3
+[05-Sep-2025 10:07:36 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active (started from /home/g679kmkifpi3/public_html/luckydraw_admin/bulk_imei_upload.php on line 2) in /home/g679kmkifpi3/public_html/luckydraw_admin/top_bar.php on line 3
+[05-Sep-2025 10:07:36 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active (started from /home/g679kmkifpi3/public_html/luckydraw_admin/bulk_imei_upload.php on line 2) in /home/g679kmkifpi3/public_html/luckydraw_admin/top_bar.php on line 3
+[05-Sep-2025 10:13:12 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active (started from /home/g679kmkifpi3/public_html/luckydraw_admin/index.php on line 3) in /home/g679kmkifpi3/public_html/luckydraw_admin/top_bar.php on line 3
+[05-Sep-2025 11:01:08 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active (started from /home/g679kmkifpi3/public_html/luckydraw_admin/index.php on line 3) in /home/g679kmkifpi3/public_html/luckydraw_admin/top_bar.php on line 3
+[05-Sep-2025 11:01:12 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active (started from /home/g679kmkifpi3/public_html/luckydraw_admin/create-user.php on line 2) in /home/g679kmkifpi3/public_html/luckydraw_admin/top_bar.php on line 3
+[05-Sep-2025 11:02:23 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active (started from /home/g679kmkifpi3/public_html/luckydraw_admin/index.php on line 3) in /home/g679kmkifpi3/public_html/luckydraw_admin/top_bar.php on line 3
+[05-Sep-2025 11:02:55 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active (started from /home/g679kmkifpi3/public_html/luckydraw_admin/index.php on line 3) in /home/g679kmkifpi3/public_html/luckydraw_admin/top_bar.php on line 3
+[05-Sep-2025 11:03:09 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active (started from /home/g679kmkifpi3/public_html/luckydraw_admin/index.php on line 3) in /home/g679kmkifpi3/public_html/luckydraw_admin/top_bar.php on line 3
+[05-Sep-2025 11:03:15 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active (started from /home/g679kmkifpi3/public_html/luckydraw_admin/index.php on line 3) in /home/g679kmkifpi3/public_html/luckydraw_admin/top_bar.php on line 3
+[05-Sep-2025 11:03:19 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active (started from /home/g679kmkifpi3/public_html/luckydraw_admin/create-user.php on line 2) in /home/g679kmkifpi3/public_html/luckydraw_admin/top_bar.php on line 3
+[05-Sep-2025 11:03:58 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active (started from /home/g679kmkifpi3/public_html/luckydraw_admin/User-list.php on line 2) in /home/g679kmkifpi3/public_html/luckydraw_admin/top_bar.php on line 3
+[05-Sep-2025 11:04:16 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active (started from /home/g679kmkifpi3/public_html/luckydraw_admin/set_gift_price.php on line 2) in /home/g679kmkifpi3/public_html/luckydraw_admin/top_bar.php on line 3
+[05-Sep-2025 11:04:48 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active (started from /home/g679kmkifpi3/public_html/luckydraw_admin/banner-upload.php on line 2) in /home/g679kmkifpi3/public_html/luckydraw_admin/top_bar.php on line 3
+[05-Sep-2025 11:05:11 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active (started from /home/g679kmkifpi3/public_html/luckydraw_admin/claim-message.php on line 2) in /home/g679kmkifpi3/public_html/luckydraw_admin/top_bar.php on line 3
+[05-Sep-2025 11:05:29 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active (started from /home/g679kmkifpi3/public_html/luckydraw_admin/claim-message.php on line 2) in /home/g679kmkifpi3/public_html/luckydraw_admin/top_bar.php on line 3
+[05-Sep-2025 11:05:52 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active (started from /home/g679kmkifpi3/public_html/luckydraw_admin/imei-check.php on line 2) in /home/g679kmkifpi3/public_html/luckydraw_admin/top_bar.php on line 3
+[05-Sep-2025 11:06:06 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active (started from /home/g679kmkifpi3/public_html/luckydraw_admin/check-gift.php on line 2) in /home/g679kmkifpi3/public_html/luckydraw_admin/top_bar.php on line 3
+[05-Sep-2025 11:06:31 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active (started from /home/g679kmkifpi3/public_html/luckydraw_admin/page_update_imei_gift.php on line 2) in /home/g679kmkifpi3/public_html/luckydraw_admin/top_bar.php on line 3
+[05-Sep-2025 11:07:34 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active (started from /home/g679kmkifpi3/public_html/luckydraw_admin/page_update_imei_gift.php on line 2) in /home/g679kmkifpi3/public_html/luckydraw_admin/top_bar.php on line 3
+[05-Sep-2025 11:08:16 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active (started from /home/g679kmkifpi3/public_html/luckydraw_admin/create-user.php on line 2) in /home/g679kmkifpi3/public_html/luckydraw_admin/top_bar.php on line 3
+[05-Sep-2025 11:08:32 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active (started from /home/g679kmkifpi3/public_html/luckydraw_admin/index.php on line 3) in /home/g679kmkifpi3/public_html/luckydraw_admin/top_bar.php on line 3
+[05-Sep-2025 11:12:35 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active (started from /home/g679kmkifpi3/public_html/luckydraw_admin/set_gift_price.php on line 2) in /home/g679kmkifpi3/public_html/luckydraw_admin/top_bar.php on line 3
+[05-Sep-2025 11:16:08 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active (started from /home/g679kmkifpi3/public_html/luckydraw_admin/index.php on line 3) in /home/g679kmkifpi3/public_html/luckydraw_admin/top_bar.php on line 3
+[05-Sep-2025 11:16:18 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active (started from /home/g679kmkifpi3/public_html/luckydraw_admin/index.php on line 3) in /home/g679kmkifpi3/public_html/luckydraw_admin/top_bar.php on line 3
+[05-Sep-2025 11:17:04 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active (started from /home/g679kmkifpi3/public_html/luckydraw_admin/index.php on line 3) in /home/g679kmkifpi3/public_html/luckydraw_admin/top_bar.php on line 3
+[05-Sep-2025 11:17:22 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active (started from /home/g679kmkifpi3/public_html/luckydraw_admin/create-user.php on line 2) in /home/g679kmkifpi3/public_html/luckydraw_admin/top_bar.php on line 3
+[05-Sep-2025 11:17:23 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active (started from /home/g679kmkifpi3/public_html/luckydraw_admin/User-list.php on line 2) in /home/g679kmkifpi3/public_html/luckydraw_admin/top_bar.php on line 3
+[05-Sep-2025 11:17:27 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active (started from /home/g679kmkifpi3/public_html/luckydraw_admin/set_gift_price.php on line 2) in /home/g679kmkifpi3/public_html/luckydraw_admin/top_bar.php on line 3
+[05-Sep-2025 11:17:32 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active (started from /home/g679kmkifpi3/public_html/luckydraw_admin/banner-upload.php on line 2) in /home/g679kmkifpi3/public_html/luckydraw_admin/top_bar.php on line 3
+[05-Sep-2025 11:18:37 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active (started from /home/g679kmkifpi3/public_html/luckydraw_admin/claim-message.php on line 2) in /home/g679kmkifpi3/public_html/luckydraw_admin/top_bar.php on line 3
+[05-Sep-2025 11:18:40 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active (started from /home/g679kmkifpi3/public_html/luckydraw_admin/imei-check.php on line 2) in /home/g679kmkifpi3/public_html/luckydraw_admin/top_bar.php on line 3
+[05-Sep-2025 11:18:41 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active (started from /home/g679kmkifpi3/public_html/luckydraw_admin/check-gift.php on line 2) in /home/g679kmkifpi3/public_html/luckydraw_admin/top_bar.php on line 3
+[05-Sep-2025 11:18:43 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active (started from /home/g679kmkifpi3/public_html/luckydraw_admin/page_update_imei_gift.php on line 2) in /home/g679kmkifpi3/public_html/luckydraw_admin/top_bar.php on line 3
+[05-Sep-2025 11:19:41 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active (started from /home/g679kmkifpi3/public_html/luckydraw_admin/registration-list.php on line 2) in /home/g679kmkifpi3/public_html/luckydraw_admin/top_bar.php on line 3
+[05-Sep-2025 11:19:51 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active (started from /home/g679kmkifpi3/public_html/luckydraw_admin/claim-list.php on line 2) in /home/g679kmkifpi3/public_html/luckydraw_admin/top_bar.php on line 3
+[05-Sep-2025 11:19:53 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active (started from /home/g679kmkifpi3/public_html/luckydraw_admin/single_imei_upload.php on line 2) in /home/g679kmkifpi3/public_html/luckydraw_admin/top_bar.php on line 3
+[05-Sep-2025 11:20:00 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active (started from /home/g679kmkifpi3/public_html/luckydraw_admin/bulk_imei_upload.php on line 2) in /home/g679kmkifpi3/public_html/luckydraw_admin/top_bar.php on line 3
+[05-Sep-2025 11:20:00 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active (started from /home/g679kmkifpi3/public_html/luckydraw_admin/bulk_imei_upload.php on line 2) in /home/g679kmkifpi3/public_html/luckydraw_admin/top_bar.php on line 3
+[05-Sep-2025 11:25:45 UTC] Clear table action received
+[05-Sep-2025 11:25:45 UTC] POST data: Array
+(
+    [action] => clear_table
+)
+
+[05-Sep-2025 11:25:45 UTC] Server request method: POST
+[05-Sep-2025 11:25:45 UTC] Attempting to send success response
+[05-Sep-2025 11:25:45 UTC] Success response sent: {"status":"success","message":"Table cleared successfully."}
+[05-Sep-2025 11:25:50 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active (started from /home/g679kmkifpi3/public_html/luckydraw_admin/index.php on line 3) in /home/g679kmkifpi3/public_html/luckydraw_admin/top_bar.php on line 3
+[05-Sep-2025 11:25:56 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active (started from /home/g679kmkifpi3/public_html/luckydraw_admin/bulk_imei_upload.php on line 2) in /home/g679kmkifpi3/public_html/luckydraw_admin/top_bar.php on line 3
+[05-Sep-2025 11:25:56 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active (started from /home/g679kmkifpi3/public_html/luckydraw_admin/bulk_imei_upload.php on line 2) in /home/g679kmkifpi3/public_html/luckydraw_admin/top_bar.php on line 3
+[05-Sep-2025 11:26:00 UTC] Clear table action received
+[05-Sep-2025 11:26:00 UTC] POST data: Array
+(
+    [action] => clear_table
+)
+
+[05-Sep-2025 11:26:00 UTC] Server request method: POST
+[05-Sep-2025 11:26:00 UTC] Attempting to send success response
+[05-Sep-2025 11:26:00 UTC] Success response sent: {"status":"success","message":"Table cleared successfully."}
+[05-Sep-2025 11:27:41 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active (started from /home/g679kmkifpi3/public_html/luckydraw_admin/index.php on line 3) in /home/g679kmkifpi3/public_html/luckydraw_admin/top_bar.php on line 3
+[05-Sep-2025 11:29:03 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active (started from /home/g679kmkifpi3/public_html/luckydraw_admin/bulk_imei_upload.php on line 2) in /home/g679kmkifpi3/public_html/luckydraw_admin/top_bar.php on line 3
+[05-Sep-2025 11:29:04 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active (started from /home/g679kmkifpi3/public_html/luckydraw_admin/bulk_imei_upload.php on line 2) in /home/g679kmkifpi3/public_html/luckydraw_admin/top_bar.php on line 3
+[05-Sep-2025 11:33:40 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active (started from /home/g679kmkifpi3/public_html/luckydraw_admin/bulk_imei_upload.php on line 2) in /home/g679kmkifpi3/public_html/luckydraw_admin/top_bar.php on line 3
+[05-Sep-2025 11:33:41 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active (started from /home/g679kmkifpi3/public_html/luckydraw_admin/bulk_imei_upload.php on line 2) in /home/g679kmkifpi3/public_html/luckydraw_admin/top_bar.php on line 3
+[05-Sep-2025 12:14:41 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active (started from /home/g679kmkifpi3/public_html/luckydraw_admin/index.php on line 3) in /home/g679kmkifpi3/public_html/luckydraw_admin/top_bar.php on line 3
+[05-Sep-2025 12:15:05 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active (started from /home/g679kmkifpi3/public_html/luckydraw_admin/bulk_imei_upload.php on line 2) in /home/g679kmkifpi3/public_html/luckydraw_admin/top_bar.php on line 3
+[05-Sep-2025 12:15:05 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active (started from /home/g679kmkifpi3/public_html/luckydraw_admin/bulk_imei_upload.php on line 2) in /home/g679kmkifpi3/public_html/luckydraw_admin/top_bar.php on line 3
+[05-Sep-2025 12:15:08 UTC] Clear table action received
+[05-Sep-2025 12:15:08 UTC] POST data: Array
+(
+    [action] => clear_table
+)
+
+[05-Sep-2025 12:15:08 UTC] Server request method: POST
+[05-Sep-2025 12:15:08 UTC] Attempting to send success response
+[05-Sep-2025 12:15:08 UTC] Success response sent: {"status":"success","message":"Table cleared successfully."}
+[05-Sep-2025 12:15:15 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active (started from /home/g679kmkifpi3/public_html/luckydraw_admin/index.php on line 3) in /home/g679kmkifpi3/public_html/luckydraw_admin/top_bar.php on line 3
+[05-Sep-2025 12:20:37 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active (started from /home/g679kmkifpi3/public_html/luckydraw_admin/bulk_imei_upload.php on line 2) in /home/g679kmkifpi3/public_html/luckydraw_admin/top_bar.php on line 3
+[05-Sep-2025 12:20:37 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active (started from /home/g679kmkifpi3/public_html/luckydraw_admin/bulk_imei_upload.php on line 2) in /home/g679kmkifpi3/public_html/luckydraw_admin/top_bar.php on line 3
+[05-Sep-2025 12:20:50 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active (started from /home/g679kmkifpi3/public_html/luckydraw_admin/single_imei_upload.php on line 2) in /home/g679kmkifpi3/public_html/luckydraw_admin/top_bar.php on line 3
+[05-Sep-2025 12:22:35 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active (started from /home/g679kmkifpi3/public_html/luckydraw_admin/bulk_imei_upload.php on line 2) in /home/g679kmkifpi3/public_html/luckydraw_admin/top_bar.php on line 3
+[05-Sep-2025 12:22:35 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active (started from /home/g679kmkifpi3/public_html/luckydraw_admin/bulk_imei_upload.php on line 2) in /home/g679kmkifpi3/public_html/luckydraw_admin/top_bar.php on line 3
+[05-Sep-2025 12:22:38 UTC] Clear table action received
+[05-Sep-2025 12:22:38 UTC] POST data: Array
+(
+    [action] => clear_table
+)
+
+[05-Sep-2025 12:22:38 UTC] Server request method: POST
+[05-Sep-2025 12:22:38 UTC] Attempting to send success response
+[05-Sep-2025 12:22:38 UTC] Success response sent: {"status":"success","message":"Table cleared successfully."}
+[05-Sep-2025 12:22:46 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active (started from /home/g679kmkifpi3/public_html/luckydraw_admin/index.php on line 3) in /home/g679kmkifpi3/public_html/luckydraw_admin/top_bar.php on line 3
+[05-Sep-2025 12:29:23 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active (started from /home/g679kmkifpi3/public_html/luckydraw_admin/index.php on line 3) in /home/g679kmkifpi3/public_html/luckydraw_admin/top_bar.php on line 3
+[05-Sep-2025 12:29:27 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active (started from /home/g679kmkifpi3/public_html/luckydraw_admin/bulk_imei_upload.php on line 2) in /home/g679kmkifpi3/public_html/luckydraw_admin/top_bar.php on line 3
+[05-Sep-2025 12:29:27 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active (started from /home/g679kmkifpi3/public_html/luckydraw_admin/bulk_imei_upload.php on line 2) in /home/g679kmkifpi3/public_html/luckydraw_admin/top_bar.php on line 3
+[05-Sep-2025 12:29:35 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active (started from /home/g679kmkifpi3/public_html/luckydraw_admin/bulk_imei_upload.php on line 2) in /home/g679kmkifpi3/public_html/luckydraw_admin/top_bar.php on line 3
+[05-Sep-2025 12:29:35 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active (started from /home/g679kmkifpi3/public_html/luckydraw_admin/bulk_imei_upload.php on line 2) in /home/g679kmkifpi3/public_html/luckydraw_admin/top_bar.php on line 3
+[05-Sep-2025 12:29:52 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active (started from /home/g679kmkifpi3/public_html/luckydraw_admin/bulk_imei_upload.php on line 2) in /home/g679kmkifpi3/public_html/luckydraw_admin/top_bar.php on line 3
+[05-Sep-2025 12:29:52 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active (started from /home/g679kmkifpi3/public_html/luckydraw_admin/bulk_imei_upload.php on line 2) in /home/g679kmkifpi3/public_html/luckydraw_admin/top_bar.php on line 3
+[05-Sep-2025 12:30:43 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active (started from /home/g679kmkifpi3/public_html/luckydraw_admin/bulk_imei_upload.php on line 2) in /home/g679kmkifpi3/public_html/luckydraw_admin/top_bar.php on line 3
+[05-Sep-2025 12:30:44 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active (started from /home/g679kmkifpi3/public_html/luckydraw_admin/bulk_imei_upload.php on line 2) in /home/g679kmkifpi3/public_html/luckydraw_admin/top_bar.php on line 3
+[05-Sep-2025 12:30:58 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active (started from /home/g679kmkifpi3/public_html/luckydraw_admin/bulk_imei_upload.php on line 2) in /home/g679kmkifpi3/public_html/luckydraw_admin/top_bar.php on line 3
+[05-Sep-2025 12:30:58 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active (started from /home/g679kmkifpi3/public_html/luckydraw_admin/bulk_imei_upload.php on line 2) in /home/g679kmkifpi3/public_html/luckydraw_admin/top_bar.php on line 3
+[05-Sep-2025 12:31:01 UTC] Clear table action received
+[05-Sep-2025 12:31:01 UTC] POST data: Array
+(
+    [action] => clear_table
+)
+
+[05-Sep-2025 12:31:01 UTC] Server request method: POST
+[05-Sep-2025 12:31:01 UTC] Attempting to send success response
+[05-Sep-2025 12:31:01 UTC] Success response sent: {"status":"success","message":"Table cleared successfully."}
+[05-Sep-2025 12:31:21 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active (started from /home/g679kmkifpi3/public_html/luckydraw_admin/single_imei_upload.php on line 2) in /home/g679kmkifpi3/public_html/luckydraw_admin/top_bar.php on line 3
+[05-Sep-2025 12:32:11 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active (started from /home/g679kmkifpi3/public_html/luckydraw_admin/bulk_imei_upload.php on line 2) in /home/g679kmkifpi3/public_html/luckydraw_admin/top_bar.php on line 3
+[05-Sep-2025 12:32:12 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active (started from /home/g679kmkifpi3/public_html/luckydraw_admin/bulk_imei_upload.php on line 2) in /home/g679kmkifpi3/public_html/luckydraw_admin/top_bar.php on line 3
+[05-Sep-2025 12:32:15 UTC] Clear table action received
+[05-Sep-2025 12:32:15 UTC] POST data: Array
+(
+    [action] => clear_table
+)
+
+[05-Sep-2025 12:32:15 UTC] Server request method: POST
+[05-Sep-2025 12:32:15 UTC] Attempting to send success response
+[05-Sep-2025 12:32:15 UTC] Success response sent: {"status":"success","message":"Table cleared successfully."}
+[05-Sep-2025 12:32:38 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active (started from /home/g679kmkifpi3/public_html/luckydraw_admin/bulk_imei_upload.php on line 2) in /home/g679kmkifpi3/public_html/luckydraw_admin/top_bar.php on line 3
+[05-Sep-2025 12:32:38 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active (started from /home/g679kmkifpi3/public_html/luckydraw_admin/bulk_imei_upload.php on line 2) in /home/g679kmkifpi3/public_html/luckydraw_admin/top_bar.php on line 3
+[05-Sep-2025 12:32:43 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active (started from /home/g679kmkifpi3/public_html/luckydraw_admin/claim-list.php on line 2) in /home/g679kmkifpi3/public_html/luckydraw_admin/top_bar.php on line 3
+[05-Sep-2025 12:32:47 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active (started from /home/g679kmkifpi3/public_html/luckydraw_admin/registration-list.php on line 2) in /home/g679kmkifpi3/public_html/luckydraw_admin/top_bar.php on line 3
+[05-Sep-2025 12:32:50 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active (started from /home/g679kmkifpi3/public_html/luckydraw_admin/page_update_imei_gift.php on line 2) in /home/g679kmkifpi3/public_html/luckydraw_admin/top_bar.php on line 3
+[05-Sep-2025 12:32:52 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active (started from /home/g679kmkifpi3/public_html/luckydraw_admin/claim-message.php on line 2) in /home/g679kmkifpi3/public_html/luckydraw_admin/top_bar.php on line 3
+[05-Sep-2025 12:32:56 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active (started from /home/g679kmkifpi3/public_html/luckydraw_admin/set_gift_price.php on line 2) in /home/g679kmkifpi3/public_html/luckydraw_admin/top_bar.php on line 3
+[05-Sep-2025 12:33:10 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active (started from /home/g679kmkifpi3/public_html/luckydraw_admin/User-list.php on line 2) in /home/g679kmkifpi3/public_html/luckydraw_admin/top_bar.php on line 3
+[05-Sep-2025 12:33:13 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active (started from /home/g679kmkifpi3/public_html/luckydraw_admin/create-user.php on line 2) in /home/g679kmkifpi3/public_html/luckydraw_admin/top_bar.php on line 3
+[05-Sep-2025 12:36:50 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active (started from /home/g679kmkifpi3/public_html/luckydraw_admin/index.php on line 3) in /home/g679kmkifpi3/public_html/luckydraw_admin/top_bar.php on line 3
+[05-Sep-2025 12:37:12 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active (started from /home/g679kmkifpi3/public_html/luckydraw_admin/single_imei_upload.php on line 2) in /home/g679kmkifpi3/public_html/luckydraw_admin/top_bar.php on line 3
+[05-Sep-2025 12:38:55 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active (started from /home/g679kmkifpi3/public_html/luckydraw_admin/create-user.php on line 2) in /home/g679kmkifpi3/public_html/luckydraw_admin/top_bar.php on line 3
+[05-Sep-2025 12:53:03 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active (started from /home/g679kmkifpi3/public_html/luckydraw_admin/create-user.php on line 2) in /home/g679kmkifpi3/public_html/luckydraw_admin/top_bar.php on line 3
+[05-Sep-2025 12:53:28 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active (started from /home/g679kmkifpi3/public_html/luckydraw_admin/create-user.php on line 2) in /home/g679kmkifpi3/public_html/luckydraw_admin/top_bar.php on line 3
+[05-Sep-2025 12:53:32 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active (started from /home/g679kmkifpi3/public_html/luckydraw_admin/User-list.php on line 2) in /home/g679kmkifpi3/public_html/luckydraw_admin/top_bar.php on line 3
+[05-Sep-2025 12:54:03 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active (started from /home/g679kmkifpi3/public_html/luckydraw_admin/set_gift_price.php on line 2) in /home/g679kmkifpi3/public_html/luckydraw_admin/top_bar.php on line 3
+[05-Sep-2025 12:54:08 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active (started from /home/g679kmkifpi3/public_html/luckydraw_admin/single_imei_upload.php on line 2) in /home/g679kmkifpi3/public_html/luckydraw_admin/top_bar.php on line 3
+[05-Sep-2025 13:01:53 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active (started from /home/g679kmkifpi3/public_html/luckydraw_admin/single_imei_upload.php on line 2) in /home/g679kmkifpi3/public_html/luckydraw_admin/top_bar.php on line 3
+[06-Sep-2025 05:02:03 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active (started from /home/g679kmkifpi3/public_html/luckydraw_admin/index.php on line 3) in /home/g679kmkifpi3/public_html/luckydraw_admin/top_bar.php on line 3
+[06-Sep-2025 05:35:48 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active (started from /home/g679kmkifpi3/public_html/luckydraw_admin/index.php on line 3) in /home/g679kmkifpi3/public_html/luckydraw_admin/top_bar.php on line 3
+[06-Sep-2025 05:35:52 UTC] PHP Parse error:  syntax error, unexpected token "<" in /home/g679kmkifpi3/public_html/luckydraw_admin/single_imei_upload.php on line 114
+[06-Sep-2025 05:35:55 UTC] PHP Parse error:  syntax error, unexpected token "<" in /home/g679kmkifpi3/public_html/luckydraw_admin/single_imei_upload.php on line 114
+[06-Sep-2025 05:36:11 UTC] PHP Parse error:  syntax error, unexpected token "<" in /home/g679kmkifpi3/public_html/luckydraw_admin/single_imei_upload.php on line 114
+[06-Sep-2025 05:36:14 UTC] PHP Parse error:  syntax error, unexpected token "<" in /home/g679kmkifpi3/public_html/luckydraw_admin/single_imei_upload.php on line 114
+[06-Sep-2025 05:36:49 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active (started from /home/g679kmkifpi3/public_html/luckydraw_admin/single_imei_upload.php on line 2) in /home/g679kmkifpi3/public_html/luckydraw_admin/top_bar.php on line 3
+[06-Sep-2025 05:38:52 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active (started from /home/g679kmkifpi3/public_html/luckydraw_admin/single_imei_upload.php on line 2) in /home/g679kmkifpi3/public_html/luckydraw_admin/top_bar.php on line 3
+[06-Sep-2025 05:38:52 UTC] PHP Warning:  Array to string conversion in /home/g679kmkifpi3/public_html/luckydraw_admin/single_imei_upload.php on line 114
+[06-Sep-2025 05:38:52 UTC] PHP Warning:  Array to string conversion in /home/g679kmkifpi3/public_html/luckydraw_admin/single_imei_upload.php on line 114
+[06-Sep-2025 05:38:52 UTC] PHP Warning:  Array to string conversion in /home/g679kmkifpi3/public_html/luckydraw_admin/single_imei_upload.php on line 114
+[06-Sep-2025 05:38:52 UTC] PHP Warning:  Array to string conversion in /home/g679kmkifpi3/public_html/luckydraw_admin/single_imei_upload.php on line 114
+[06-Sep-2025 05:38:52 UTC] PHP Warning:  Array to string conversion in /home/g679kmkifpi3/public_html/luckydraw_admin/single_imei_upload.php on line 114
+[06-Sep-2025 05:38:52 UTC] PHP Warning:  Array to string conversion in /home/g679kmkifpi3/public_html/luckydraw_admin/single_imei_upload.php on line 114
+[06-Sep-2025 05:38:52 UTC] PHP Warning:  Array to string conversion in /home/g679kmkifpi3/public_html/luckydraw_admin/single_imei_upload.php on line 114
+[06-Sep-2025 05:38:52 UTC] PHP Warning:  Array to string conversion in /home/g679kmkifpi3/public_html/luckydraw_admin/single_imei_upload.php on line 114
+[06-Sep-2025 05:38:52 UTC] PHP Warning:  Array to string conversion in /home/g679kmkifpi3/public_html/luckydraw_admin/single_imei_upload.php on line 114
+[06-Sep-2025 05:38:52 UTC] PHP Warning:  Array to string conversion in /home/g679kmkifpi3/public_html/luckydraw_admin/single_imei_upload.php on line 114
+[06-Sep-2025 05:38:52 UTC] PHP Warning:  Array to string conversion in /home/g679kmkifpi3/public_html/luckydraw_admin/single_imei_upload.php on line 114
+[06-Sep-2025 05:38:52 UTC] PHP Warning:  Array to string conversion in /home/g679kmkifpi3/public_html/luckydraw_admin/single_imei_upload.php on line 114
+[06-Sep-2025 05:38:52 UTC] PHP Warning:  Array to string conversion in /home/g679kmkifpi3/public_html/luckydraw_admin/single_imei_upload.php on line 114
+[06-Sep-2025 05:38:52 UTC] PHP Warning:  Array to string conversion in /home/g679kmkifpi3/public_html/luckydraw_admin/single_imei_upload.php on line 114
+[06-Sep-2025 05:38:52 UTC] PHP Warning:  Array to string conversion in /home/g679kmkifpi3/public_html/luckydraw_admin/single_imei_upload.php on line 114
+[06-Sep-2025 05:38:52 UTC] PHP Warning:  Array to string conversion in /home/g679kmkifpi3/public_html/luckydraw_admin/single_imei_upload.php on line 114
+[06-Sep-2025 05:38:52 UTC] PHP Warning:  Array to string conversion in /home/g679kmkifpi3/public_html/luckydraw_admin/single_imei_upload.php on line 114
+[06-Sep-2025 05:38:52 UTC] PHP Warning:  Array to string conversion in /home/g679kmkifpi3/public_html/luckydraw_admin/single_imei_upload.php on line 114
+[06-Sep-2025 05:38:52 UTC] PHP Warning:  Array to string conversion in /home/g679kmkifpi3/public_html/luckydraw_admin/single_imei_upload.php on line 114
+[06-Sep-2025 05:38:52 UTC] PHP Warning:  Array to string conversion in /home/g679kmkifpi3/public_html/luckydraw_admin/single_imei_upload.php on line 114
+[06-Sep-2025 05:38:52 UTC] PHP Warning:  Array to string conversion in /home/g679kmkifpi3/public_html/luckydraw_admin/single_imei_upload.php on line 114
+[06-Sep-2025 05:38:52 UTC] PHP Warning:  Array to string conversion in /home/g679kmkifpi3/public_html/luckydraw_admin/single_imei_upload.php on line 114
+[06-Sep-2025 05:38:52 UTC] PHP Warning:  Array to string conversion in /home/g679kmkifpi3/public_html/luckydraw_admin/single_imei_upload.php on line 114
+[06-Sep-2025 05:38:52 UTC] PHP Warning:  Array to string conversion in /home/g679kmkifpi3/public_html/luckydraw_admin/single_imei_upload.php on line 114
+[06-Sep-2025 05:38:52 UTC] PHP Warning:  Array to string conversion in /home/g679kmkifpi3/public_html/luckydraw_admin/single_imei_upload.php on line 114
+[06-Sep-2025 05:38:52 UTC] PHP Warning:  Array to string conversion in /home/g679kmkifpi3/public_html/luckydraw_admin/single_imei_upload.php on line 114
+[06-Sep-2025 05:38:52 UTC] PHP Warning:  Array to string conversion in /home/g679kmkifpi3/public_html/luckydraw_admin/single_imei_upload.php on line 114
+[06-Sep-2025 05:38:52 UTC] PHP Warning:  Array to string conversion in /home/g679kmkifpi3/public_html/luckydraw_admin/single_imei_upload.php on line 114
+[06-Sep-2025 05:38:52 UTC] PHP Warning:  Array to string conversion in /home/g679kmkifpi3/public_html/luckydraw_admin/single_imei_upload.php on line 114
+[06-Sep-2025 05:38:52 UTC] PHP Warning:  Array to string conversion in /home/g679kmkifpi3/public_html/luckydraw_admin/single_imei_upload.php on line 114
+[06-Sep-2025 05:38:52 UTC] PHP Warning:  Array to string conversion in /home/g679kmkifpi3/public_html/luckydraw_admin/single_imei_upload.php on line 114
+[06-Sep-2025 05:38:52 UTC] PHP Warning:  Array to string conversion in /home/g679kmkifpi3/public_html/luckydraw_admin/single_imei_upload.php on line 114
+[06-Sep-2025 05:38:52 UTC] PHP Warning:  Array to string conversion in /home/g679kmkifpi3/public_html/luckydraw_admin/single_imei_upload.php on line 114
+[06-Sep-2025 05:38:52 UTC] PHP Warning:  Array to string conversion in /home/g679kmkifpi3/public_html/luckydraw_admin/single_imei_upload.php on line 114
+[06-Sep-2025 05:38:52 UTC] PHP Warning:  Array to string conversion in /home/g679kmkifpi3/public_html/luckydraw_admin/single_imei_upload.php on line 114
+[06-Sep-2025 05:38:52 UTC] PHP Warning:  Array to string conversion in /home/g679kmkifpi3/public_html/luckydraw_admin/single_imei_upload.php on line 114
+[06-Sep-2025 05:38:52 UTC] PHP Warning:  Array to string conversion in /home/g679kmkifpi3/public_html/luckydraw_admin/single_imei_upload.php on line 114
+[06-Sep-2025 05:38:52 UTC] PHP Warning:  Array to string conversion in /home/g679kmkifpi3/public_html/luckydraw_admin/single_imei_upload.php on line 114
+[06-Sep-2025 05:38:52 UTC] PHP Warning:  Array to string conversion in /home/g679kmkifpi3/public_html/luckydraw_admin/single_imei_upload.php on line 114
+[06-Sep-2025 05:38:52 UTC] PHP Warning:  Array to string conversion in /home/g679kmkifpi3/public_html/luckydraw_admin/single_imei_upload.php on line 114
+[06-Sep-2025 05:39:26 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active (started from /home/g679kmkifpi3/public_html/luckydraw_admin/single_imei_upload.php on line 2) in /home/g679kmkifpi3/public_html/luckydraw_admin/top_bar.php on line 3
+[06-Sep-2025 05:39:26 UTC] PHP Warning:  Attempt to read property "gift_name" on array in /home/g679kmkifpi3/public_html/luckydraw_admin/single_imei_upload.php on line 114
+[06-Sep-2025 05:39:26 UTC] PHP Warning:  Attempt to read property "gift_name" on array in /home/g679kmkifpi3/public_html/luckydraw_admin/single_imei_upload.php on line 114
+[06-Sep-2025 05:39:26 UTC] PHP Warning:  Attempt to read property "gift_name" on array in /home/g679kmkifpi3/public_html/luckydraw_admin/single_imei_upload.php on line 114
+[06-Sep-2025 05:39:26 UTC] PHP Warning:  Attempt to read property "gift_name" on array in /home/g679kmkifpi3/public_html/luckydraw_admin/single_imei_upload.php on line 114
+[06-Sep-2025 05:39:26 UTC] PHP Warning:  Attempt to read property "gift_name" on array in /home/g679kmkifpi3/public_html/luckydraw_admin/single_imei_upload.php on line 114
+[06-Sep-2025 05:39:26 UTC] PHP Warning:  Attempt to read property "gift_name" on array in /home/g679kmkifpi3/public_html/luckydraw_admin/single_imei_upload.php on line 114
+[06-Sep-2025 05:39:26 UTC] PHP Warning:  Attempt to read property "gift_name" on array in /home/g679kmkifpi3/public_html/luckydraw_admin/single_imei_upload.php on line 114
+[06-Sep-2025 05:39:26 UTC] PHP Warning:  Attempt to read property "gift_name" on array in /home/g679kmkifpi3/public_html/luckydraw_admin/single_imei_upload.php on line 114
+[06-Sep-2025 05:39:26 UTC] PHP Warning:  Attempt to read property "gift_name" on array in /home/g679kmkifpi3/public_html/luckydraw_admin/single_imei_upload.php on line 114
+[06-Sep-2025 05:39:26 UTC] PHP Warning:  Attempt to read property "gift_name" on array in /home/g679kmkifpi3/public_html/luckydraw_admin/single_imei_upload.php on line 114
+[06-Sep-2025 05:39:26 UTC] PHP Warning:  Attempt to read property "gift_name" on array in /home/g679kmkifpi3/public_html/luckydraw_admin/single_imei_upload.php on line 114
+[06-Sep-2025 05:39:26 UTC] PHP Warning:  Attempt to read property "gift_name" on array in /home/g679kmkifpi3/public_html/luckydraw_admin/single_imei_upload.php on line 114
+[06-Sep-2025 05:39:26 UTC] PHP Warning:  Attempt to read property "gift_name" on array in /home/g679kmkifpi3/public_html/luckydraw_admin/single_imei_upload.php on line 114
+[06-Sep-2025 05:39:26 UTC] PHP Warning:  Attempt to read property "gift_name" on array in /home/g679kmkifpi3/public_html/luckydraw_admin/single_imei_upload.php on line 114
+[06-Sep-2025 05:39:26 UTC] PHP Warning:  Attempt to read property "gift_name" on array in /home/g679kmkifpi3/public_html/luckydraw_admin/single_imei_upload.php on line 114
+[06-Sep-2025 05:39:26 UTC] PHP Warning:  Attempt to read property "gift_name" on array in /home/g679kmkifpi3/public_html/luckydraw_admin/single_imei_upload.php on line 114
+[06-Sep-2025 05:39:26 UTC] PHP Warning:  Attempt to read property "gift_name" on array in /home/g679kmkifpi3/public_html/luckydraw_admin/single_imei_upload.php on line 114
+[06-Sep-2025 05:39:26 UTC] PHP Warning:  Attempt to read property "gift_name" on array in /home/g679kmkifpi3/public_html/luckydraw_admin/single_imei_upload.php on line 114
+[06-Sep-2025 05:39:26 UTC] PHP Warning:  Attempt to read property "gift_name" on array in /home/g679kmkifpi3/public_html/luckydraw_admin/single_imei_upload.php on line 114
+[06-Sep-2025 05:39:26 UTC] PHP Warning:  Attempt to read property "gift_name" on array in /home/g679kmkifpi3/public_html/luckydraw_admin/single_imei_upload.php on line 114
+[06-Sep-2025 05:39:26 UTC] PHP Warning:  Attempt to read property "gift_name" on array in /home/g679kmkifpi3/public_html/luckydraw_admin/single_imei_upload.php on line 114
+[06-Sep-2025 05:39:26 UTC] PHP Warning:  Attempt to read property "gift_name" on array in /home/g679kmkifpi3/public_html/luckydraw_admin/single_imei_upload.php on line 114
+[06-Sep-2025 05:39:26 UTC] PHP Warning:  Attempt to read property "gift_name" on array in /home/g679kmkifpi3/public_html/luckydraw_admin/single_imei_upload.php on line 114
+[06-Sep-2025 05:39:26 UTC] PHP Warning:  Attempt to read property "gift_name" on array in /home/g679kmkifpi3/public_html/luckydraw_admin/single_imei_upload.php on line 114
+[06-Sep-2025 05:39:26 UTC] PHP Warning:  Attempt to read property "gift_name" on array in /home/g679kmkifpi3/public_html/luckydraw_admin/single_imei_upload.php on line 114
+[06-Sep-2025 05:39:26 UTC] PHP Warning:  Attempt to read property "gift_name" on array in /home/g679kmkifpi3/public_html/luckydraw_admin/single_imei_upload.php on line 114
+[06-Sep-2025 05:39:26 UTC] PHP Warning:  Attempt to read property "gift_name" on array in /home/g679kmkifpi3/public_html/luckydraw_admin/single_imei_upload.php on line 114
+[06-Sep-2025 05:39:26 UTC] PHP Warning:  Attempt to read property "gift_name" on array in /home/g679kmkifpi3/public_html/luckydraw_admin/single_imei_upload.php on line 114
+[06-Sep-2025 05:39:26 UTC] PHP Warning:  Attempt to read property "gift_name" on array in /home/g679kmkifpi3/public_html/luckydraw_admin/single_imei_upload.php on line 114
+[06-Sep-2025 05:39:26 UTC] PHP Warning:  Attempt to read property "gift_name" on array in /home/g679kmkifpi3/public_html/luckydraw_admin/single_imei_upload.php on line 114
+[06-Sep-2025 05:39:26 UTC] PHP Warning:  Attempt to read property "gift_name" on array in /home/g679kmkifpi3/public_html/luckydraw_admin/single_imei_upload.php on line 114
+[06-Sep-2025 05:39:26 UTC] PHP Warning:  Attempt to read property "gift_name" on array in /home/g679kmkifpi3/public_html/luckydraw_admin/single_imei_upload.php on line 114
+[06-Sep-2025 05:39:26 UTC] PHP Warning:  Attempt to read property "gift_name" on array in /home/g679kmkifpi3/public_html/luckydraw_admin/single_imei_upload.php on line 114
+[06-Sep-2025 05:39:26 UTC] PHP Warning:  Attempt to read property "gift_name" on array in /home/g679kmkifpi3/public_html/luckydraw_admin/single_imei_upload.php on line 114
+[06-Sep-2025 05:39:26 UTC] PHP Warning:  Attempt to read property "gift_name" on array in /home/g679kmkifpi3/public_html/luckydraw_admin/single_imei_upload.php on line 114
+[06-Sep-2025 05:39:26 UTC] PHP Warning:  Attempt to read property "gift_name" on array in /home/g679kmkifpi3/public_html/luckydraw_admin/single_imei_upload.php on line 114
+[06-Sep-2025 05:39:26 UTC] PHP Warning:  Attempt to read property "gift_name" on array in /home/g679kmkifpi3/public_html/luckydraw_admin/single_imei_upload.php on line 114
+[06-Sep-2025 05:39:26 UTC] PHP Warning:  Attempt to read property "gift_name" on array in /home/g679kmkifpi3/public_html/luckydraw_admin/single_imei_upload.php on line 114
+[06-Sep-2025 05:39:26 UTC] PHP Warning:  Attempt to read property "gift_name" on array in /home/g679kmkifpi3/public_html/luckydraw_admin/single_imei_upload.php on line 114
+[06-Sep-2025 05:39:26 UTC] PHP Warning:  Attempt to read property "gift_name" on array in /home/g679kmkifpi3/public_html/luckydraw_admin/single_imei_upload.php on line 114
+[06-Sep-2025 05:41:15 UTC] PHP Parse error:  syntax error, unexpected token ";" in /home/g679kmkifpi3/public_html/luckydraw_admin/single_imei_upload.php on line 115
+[06-Sep-2025 05:41:18 UTC] PHP Parse error:  syntax error, unexpected token ";" in /home/g679kmkifpi3/public_html/luckydraw_admin/single_imei_upload.php on line 115
+[06-Sep-2025 05:50:17 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active (started from /home/g679kmkifpi3/public_html/luckydraw_admin/single_imei_upload.php on line 2) in /home/g679kmkifpi3/public_html/luckydraw_admin/top_bar.php on line 3
+[06-Sep-2025 05:51:53 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active (started from /home/g679kmkifpi3/public_html/luckydraw_admin/single_imei_upload.php on line 2) in /home/g679kmkifpi3/public_html/luckydraw_admin/top_bar.php on line 3
+[06-Sep-2025 05:57:39 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active (started from /home/g679kmkifpi3/public_html/luckydraw_admin/single_imei_upload.php on line 2) in /home/g679kmkifpi3/public_html/luckydraw_admin/top_bar.php on line 3
+[06-Sep-2025 05:58:26 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active (started from /home/g679kmkifpi3/public_html/luckydraw_admin/single_imei_upload.php on line 2) in /home/g679kmkifpi3/public_html/luckydraw_admin/top_bar.php on line 3
+[06-Sep-2025 05:59:30 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active (started from /home/g679kmkifpi3/public_html/luckydraw_admin/single_imei_upload.php on line 2) in /home/g679kmkifpi3/public_html/luckydraw_admin/top_bar.php on line 3
+[06-Sep-2025 06:00:43 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active (started from /home/g679kmkifpi3/public_html/luckydraw_admin/index.php on line 3) in /home/g679kmkifpi3/public_html/luckydraw_admin/top_bar.php on line 3
+[06-Sep-2025 06:00:47 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active (started from /home/g679kmkifpi3/public_html/luckydraw_admin/create-user.php on line 2) in /home/g679kmkifpi3/public_html/luckydraw_admin/top_bar.php on line 3
+[06-Sep-2025 06:03:12 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active (started from /home/g679kmkifpi3/public_html/luckydraw_admin/single_imei_upload.php on line 2) in /home/g679kmkifpi3/public_html/luckydraw_admin/top_bar.php on line 3
+[06-Sep-2025 06:16:41 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active (started from /home/g679kmkifpi3/public_html/luckydraw_admin/single_imei_upload.php on line 2) in /home/g679kmkifpi3/public_html/luckydraw_admin/top_bar.php on line 3
+[06-Sep-2025 06:47:23 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active (started from /home/g679kmkifpi3/public_html/luckydraw_admin/single_imei_upload.php on line 2) in /home/g679kmkifpi3/public_html/luckydraw_admin/top_bar.php on line 3
+[06-Sep-2025 06:49:24 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active (started from /home/g679kmkifpi3/public_html/luckydraw_admin/single_imei_upload.php on line 2) in /home/g679kmkifpi3/public_html/luckydraw_admin/top_bar.php on line 3
+[06-Sep-2025 06:51:05 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active (started from /home/g679kmkifpi3/public_html/luckydraw_admin/single_imei_upload.php on line 2) in /home/g679kmkifpi3/public_html/luckydraw_admin/top_bar.php on line 3
+[06-Sep-2025 06:51:17 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active (started from /home/g679kmkifpi3/public_html/luckydraw_admin/single_imei_upload.php on line 2) in /home/g679kmkifpi3/public_html/luckydraw_admin/top_bar.php on line 3
+[06-Sep-2025 06:52:35 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active (started from /home/g679kmkifpi3/public_html/luckydraw_admin/single_imei_upload.php on line 2) in /home/g679kmkifpi3/public_html/luckydraw_admin/top_bar.php on line 3
+[06-Sep-2025 06:52:39 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active (started from /home/g679kmkifpi3/public_html/luckydraw_admin/single_imei_upload.php on line 2) in /home/g679kmkifpi3/public_html/luckydraw_admin/top_bar.php on line 3
+[06-Sep-2025 07:08:55 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active (started from /home/g679kmkifpi3/public_html/luckydraw_admin/single_imei_upload.php on line 2) in /home/g679kmkifpi3/public_html/luckydraw_admin/top_bar.php on line 3
+[06-Sep-2025 07:13:52 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active (started from /home/g679kmkifpi3/public_html/luckydraw_admin/single_imei_upload.php on line 2) in /home/g679kmkifpi3/public_html/luckydraw_admin/top_bar.php on line 3
+[06-Sep-2025 07:16:05 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active (started from /home/g679kmkifpi3/public_html/luckydraw_admin/single_imei_upload.php on line 2) in /home/g679kmkifpi3/public_html/luckydraw_admin/top_bar.php on line 3
+[06-Sep-2025 07:16:16 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active (started from /home/g679kmkifpi3/public_html/luckydraw_admin/single_imei_upload.php on line 2) in /home/g679kmkifpi3/public_html/luckydraw_admin/top_bar.php on line 3
+[06-Sep-2025 07:20:47 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active (started from /home/g679kmkifpi3/public_html/luckydraw_admin/single_imei_upload.php on line 2) in /home/g679kmkifpi3/public_html/luckydraw_admin/top_bar.php on line 3
+[06-Sep-2025 07:20:57 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active (started from /home/g679kmkifpi3/public_html/luckydraw_admin/single_imei_upload.php on line 2) in /home/g679kmkifpi3/public_html/luckydraw_admin/top_bar.php on line 3
+[06-Sep-2025 07:21:14 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active (started from /home/g679kmkifpi3/public_html/luckydraw_admin/single_imei_upload.php on line 2) in /home/g679kmkifpi3/public_html/luckydraw_admin/top_bar.php on line 3
+[06-Sep-2025 07:26:04 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active (started from /home/g679kmkifpi3/public_html/luckydraw_admin/single_imei_upload.php on line 2) in /home/g679kmkifpi3/public_html/luckydraw_admin/top_bar.php on line 3
+[06-Sep-2025 07:26:17 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active (started from /home/g679kmkifpi3/public_html/luckydraw_admin/create-user.php on line 2) in /home/g679kmkifpi3/public_html/luckydraw_admin/top_bar.php on line 3
+[06-Sep-2025 07:28:29 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active (started from /home/g679kmkifpi3/public_html/luckydraw_admin/create-user.php on line 2) in /home/g679kmkifpi3/public_html/luckydraw_admin/top_bar.php on line 3
+[06-Sep-2025 07:28:37 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active (started from /home/g679kmkifpi3/public_html/luckydraw_admin/single_imei_upload.php on line 2) in /home/g679kmkifpi3/public_html/luckydraw_admin/top_bar.php on line 3
+[06-Sep-2025 07:29:36 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active (started from /home/g679kmkifpi3/public_html/luckydraw_admin/create-user.php on line 2) in /home/g679kmkifpi3/public_html/luckydraw_admin/top_bar.php on line 3
+[06-Sep-2025 07:30:06 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active (started from /home/g679kmkifpi3/public_html/luckydraw_admin/create-user.php on line 2) in /home/g679kmkifpi3/public_html/luckydraw_admin/top_bar.php on line 3
+[06-Sep-2025 07:32:20 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active (started from /home/g679kmkifpi3/public_html/luckydraw_admin/create-user.php on line 2) in /home/g679kmkifpi3/public_html/luckydraw_admin/top_bar.php on line 3
+[06-Sep-2025 07:32:30 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active (started from /home/g679kmkifpi3/public_html/luckydraw_admin/create-user.php on line 2) in /home/g679kmkifpi3/public_html/luckydraw_admin/top_bar.php on line 3
+[06-Sep-2025 07:32:44 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active (started from /home/g679kmkifpi3/public_html/luckydraw_admin/create-user.php on line 2) in /home/g679kmkifpi3/public_html/luckydraw_admin/top_bar.php on line 3
+[06-Sep-2025 07:36:24 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active (started from /home/g679kmkifpi3/public_html/luckydraw_admin/create-user.php on line 2) in /home/g679kmkifpi3/public_html/luckydraw_admin/top_bar.php on line 3
+[06-Sep-2025 07:36:33 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active (started from /home/g679kmkifpi3/public_html/luckydraw_admin/create-user.php on line 2) in /home/g679kmkifpi3/public_html/luckydraw_admin/top_bar.php on line 3
+[06-Sep-2025 07:36:50 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active (started from /home/g679kmkifpi3/public_html/luckydraw_admin/create-user.php on line 2) in /home/g679kmkifpi3/public_html/luckydraw_admin/top_bar.php on line 3
+[06-Sep-2025 09:11:02 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active (started from /home/g679kmkifpi3/public_html/luckydraw_admin/index.php on line 3) in /home/g679kmkifpi3/public_html/luckydraw_admin/top_bar.php on line 3
+[06-Sep-2025 09:11:04 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active (started from /home/g679kmkifpi3/public_html/luckydraw_admin/create-user.php on line 2) in /home/g679kmkifpi3/public_html/luckydraw_admin/top_bar.php on line 3
+[06-Sep-2025 09:11:52 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active (started from /home/g679kmkifpi3/public_html/luckydraw_admin/create-user.php on line 2) in /home/g679kmkifpi3/public_html/luckydraw_admin/top_bar.php on line 3
+[06-Sep-2025 09:14:42 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active (started from /home/g679kmkifpi3/public_html/luckydraw_admin/create-user.php on line 2) in /home/g679kmkifpi3/public_html/luckydraw_admin/top_bar.php on line 3
+[06-Sep-2025 09:17:00 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active (started from /home/g679kmkifpi3/public_html/luckydraw_admin/create-user.php on line 2) in /home/g679kmkifpi3/public_html/luckydraw_admin/top_bar.php on line 3
+[06-Sep-2025 09:17:18 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active (started from /home/g679kmkifpi3/public_html/luckydraw_admin/User-list.php on line 2) in /home/g679kmkifpi3/public_html/luckydraw_admin/top_bar.php on line 3
+[06-Sep-2025 09:18:02 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active (started from /home/g679kmkifpi3/public_html/luckydraw_admin/set_gift_price.php on line 2) in /home/g679kmkifpi3/public_html/luckydraw_admin/top_bar.php on line 3
+[06-Sep-2025 09:19:27 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active (started from /home/g679kmkifpi3/public_html/luckydraw_admin/set_gift_price.php on line 2) in /home/g679kmkifpi3/public_html/luckydraw_admin/top_bar.php on line 3
+[06-Sep-2025 09:27:33 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active (started from /home/g679kmkifpi3/public_html/luckydraw_admin/index.php on line 3) in /home/g679kmkifpi3/public_html/luckydraw_admin/top_bar.php on line 3
+[06-Sep-2025 09:27:41 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active (started from /home/g679kmkifpi3/public_html/luckydraw_admin/set_gift_price.php on line 2) in /home/g679kmkifpi3/public_html/luckydraw_admin/top_bar.php on line 3
+[06-Sep-2025 09:35:56 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active (started from /home/g679kmkifpi3/public_html/luckydraw_admin/set_gift_price.php on line 2) in /home/g679kmkifpi3/public_html/luckydraw_admin/top_bar.php on line 3
+[06-Sep-2025 09:37:23 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active (started from /home/g679kmkifpi3/public_html/luckydraw_admin/set_gift_price.php on line 2) in /home/g679kmkifpi3/public_html/luckydraw_admin/top_bar.php on line 3
+[06-Sep-2025 09:43:44 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active (started from /home/g679kmkifpi3/public_html/luckydraw_admin/set_gift_price.php on line 2) in /home/g679kmkifpi3/public_html/luckydraw_admin/top_bar.php on line 3
+[06-Sep-2025 09:44:04 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active (started from /home/g679kmkifpi3/public_html/luckydraw_admin/set_gift_price.php on line 2) in /home/g679kmkifpi3/public_html/luckydraw_admin/top_bar.php on line 3
+[06-Sep-2025 09:44:41 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active (started from /home/g679kmkifpi3/public_html/luckydraw_admin/set_gift_price.php on line 2) in /home/g679kmkifpi3/public_html/luckydraw_admin/top_bar.php on line 3
+[06-Sep-2025 09:45:50 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active (started from /home/g679kmkifpi3/public_html/luckydraw_admin/index.php on line 3) in /home/g679kmkifpi3/public_html/luckydraw_admin/top_bar.php on line 3
+[06-Sep-2025 09:46:50 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active (started from /home/g679kmkifpi3/public_html/luckydraw_admin/set_gift_price.php on line 2) in /home/g679kmkifpi3/public_html/luckydraw_admin/top_bar.php on line 3
+[06-Sep-2025 09:47:39 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active (started from /home/g679kmkifpi3/public_html/luckydraw_admin/set_gift_price.php on line 2) in /home/g679kmkifpi3/public_html/luckydraw_admin/top_bar.php on line 3
+[06-Sep-2025 09:55:27 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active (started from /home/g679kmkifpi3/public_html/luckydraw_admin/set_gift_price.php on line 2) in /home/g679kmkifpi3/public_html/luckydraw_admin/top_bar.php on line 3
+[06-Sep-2025 09:58:02 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active (started from /home/g679kmkifpi3/public_html/luckydraw_admin/set_gift_price.php on line 2) in /home/g679kmkifpi3/public_html/luckydraw_admin/top_bar.php on line 3
+[06-Sep-2025 10:00:15 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active (started from /home/g679kmkifpi3/public_html/luckydraw_admin/set_gift_price.php on line 2) in /home/g679kmkifpi3/public_html/luckydraw_admin/top_bar.php on line 3
+[06-Sep-2025 10:00:50 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active (started from /home/g679kmkifpi3/public_html/luckydraw_admin/set_gift_price.php on line 2) in /home/g679kmkifpi3/public_html/luckydraw_admin/top_bar.php on line 3
+[06-Sep-2025 10:00:55 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active (started from /home/g679kmkifpi3/public_html/luckydraw_admin/set_gift_price.php on line 2) in /home/g679kmkifpi3/public_html/luckydraw_admin/top_bar.php on line 3
+[06-Sep-2025 10:01:38 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active (started from /home/g679kmkifpi3/public_html/luckydraw_admin/set_gift_price.php on line 2) in /home/g679kmkifpi3/public_html/luckydraw_admin/top_bar.php on line 3
+[06-Sep-2025 10:31:07 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active (started from /home/g679kmkifpi3/public_html/luckydraw_admin/index.php on line 3) in /home/g679kmkifpi3/public_html/luckydraw_admin/top_bar.php on line 3
+[06-Sep-2025 10:31:09 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active (started from /home/g679kmkifpi3/public_html/luckydraw_admin/set_gift_price.php on line 2) in /home/g679kmkifpi3/public_html/luckydraw_admin/top_bar.php on line 3
+[06-Sep-2025 10:31:29 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active (started from /home/g679kmkifpi3/public_html/luckydraw_admin/set_gift_price.php on line 2) in /home/g679kmkifpi3/public_html/luckydraw_admin/top_bar.php on line 3
+[06-Sep-2025 10:31:53 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active (started from /home/g679kmkifpi3/public_html/luckydraw_admin/set_gift_price.php on line 2) in /home/g679kmkifpi3/public_html/luckydraw_admin/top_bar.php on line 3
+[06-Sep-2025 10:32:25 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active (started from /home/g679kmkifpi3/public_html/luckydraw_admin/set_gift_price.php on line 2) in /home/g679kmkifpi3/public_html/luckydraw_admin/top_bar.php on line 3
+[06-Sep-2025 10:35:58 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active (started from /home/g679kmkifpi3/public_html/luckydraw_admin/index.php on line 3) in /home/g679kmkifpi3/public_html/luckydraw_admin/top_bar.php on line 3
+[06-Sep-2025 10:36:00 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active (started from /home/g679kmkifpi3/public_html/luckydraw_admin/set_gift_price.php on line 2) in /home/g679kmkifpi3/public_html/luckydraw_admin/top_bar.php on line 3
+[06-Sep-2025 11:09:21 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active (started from /home/g679kmkifpi3/public_html/luckydraw_admin/index.php on line 3) in /home/g679kmkifpi3/public_html/luckydraw_admin/top_bar.php on line 3
+[06-Sep-2025 11:09:24 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active (started from /home/g679kmkifpi3/public_html/luckydraw_admin/User-list.php on line 2) in /home/g679kmkifpi3/public_html/luckydraw_admin/top_bar.php on line 3
